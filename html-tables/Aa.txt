@@ -268,7 +268,7 @@
   <td>740</td>
   <td>Alba - A Wildlife Adventure</td>
   <td></td>
-  <td>StatusDate: 2026-11-21T00:00:00.000Z, StatusNumber: 1, StatusText: launches</td>
+  <td>StatusDate: 2026-11-29T00:00:00.000Z, StatusNumber: 5, StatusText: completable</td>
   <td>https://store.epicgames.com/p/alba-a-wildlife-adventure-93736a</td>
   <td></td>
   <td>Exploration</td>
@@ -279,7 +279,7 @@
   <td></td>
   <td>wine</td>
   <td>2021-01-01T00:00:00.000Z</td>
-  <td>2026-11-21T00:00:00.000Z</td>
+  <td>2026-11-29T00:00:00.000Z</td>
   <td>2026-11-21T00:00:00.000Z</td>
   <td>135919</td>
 </tr>

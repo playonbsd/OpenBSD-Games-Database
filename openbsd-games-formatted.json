@@ -591,9 +591,9 @@
     "Setup": "",
     "Status": {
       "StatusComment": "",
-      "StatusDate": "2026-11-21T00:00:00.000Z",
-      "StatusNumber": "1",
-      "StatusText": "launches"
+      "StatusDate": "2026-11-29T00:00:00.000Z",
+      "StatusNumber": "5",
+      "StatusText": "completable"
     },
     "Store": [
       "https://store.epicgames.com/p/alba-a-wildlife-adventure-93736a"
@@ -602,7 +602,7 @@
       "adventure",
       "casual"
     ],
-    "Updated": "2026-11-21T00:00:00.000Z",
+    "Updated": "2026-11-29T00:00:00.000Z",
     "Version": "",
     "Year": "2021-01-01T00:00:00.000Z"
   },
