@@ -265,6 +265,25 @@
   <td>33303</td>
 </tr>
 <tr>
+  <td>769</td>
+  <td>Severed Steel</td>
+  <td>2021-01-01T00:00:00.000Z</td>
+  <td>StatusDate: 2026-11-30T00:00:00.000Z, StatusNumber: 1, StatusText: launches</td>
+  <td>https://store.epicgames.com/p/severed-steel</td>
+  <td></td>
+  <td>FPS</td>
+  <td>action, cyberpunk, fast-paced, indie, scifi, stylish</td>
+  <td>Greylock Studio</td>
+  <td>Digerati</td>
+  <td></td>
+  <td></td>
+  <td>wine</td>
+  <td></td>
+  <td></td>
+  <td>2026-11-30T00:00:00.000Z</td>
+  <td>152172</td>
+</tr>
+<tr>
   <td>661</td>
   <td>Shadow Man Remastered</td>
   <td></td>
@@ -1462,6 +1481,25 @@
   <td>159919</td>
 </tr>
 <tr>
+  <td>770</td>
+  <td>Submerged: Hidden Depths</td>
+  <td>2022-01-01T00:00:00.000Z</td>
+  <td>StatusDate: 2026-11-30T00:00:00.000Z, StatusNumber: 1, StatusText: launches</td>
+  <td>https://store.epicgames.com/p/submerged-hidden-depths-6065a1</td>
+  <td></td>
+  <td>Puzzle Adventure</td>
+  <td>colourful, exploration</td>
+  <td>Uppercut Games Pty Ltd</td>
+  <td>Uppercut Games Pty Ltd</td>
+  <td></td>
+  <td></td>
+  <td>wine</td>
+  <td></td>
+  <td></td>
+  <td>2026-11-30T00:00:00.000Z</td>
+  <td>141373</td>
+</tr>
+<tr>
   <td>436</td>
   <td>Sudocats</td>
   <td>1.11</td>
@@ -1517,6 +1555,25 @@
   <td>2024-08-24T00:00:00.000Z</td>
   <td>2024-08-24T00:00:00.000Z</td>
   <td>110416</td>
+</tr>
+<tr>
+  <td>771</td>
+  <td>Sundered: Eldritch Edition</td>
+  <td>2017-01-01T00:00:00.000Z</td>
+  <td>StatusDate: 2026-11-30T00:00:00.000Z, StatusNumber: 1, StatusText: launches</td>
+  <td>https://store.epicgames.com/p/sundered-eldritch-edition</td>
+  <td></td>
+  <td>Metroidvania</td>
+  <td>Lovecraftian, action, indie</td>
+  <td>Thunder Lotus</td>
+  <td>Thunder Lotus</td>
+  <td></td>
+  <td></td>
+  <td>wine</td>
+  <td></td>
+  <td></td>
+  <td>2026-11-30T00:00:00.000Z</td>
+  <td>113102</td>
 </tr>
 <tr>
   <td>364</td>
@@ -1745,6 +1802,25 @@
   <td>2026-10-13T00:00:00.000Z</td>
   <td>2026-10-13T00:00:00.000Z</td>
   <td>89354</td>
+</tr>
+<tr>
+  <td>772</td>
+  <td>Surgeon Simulator 2</td>
+  <td>2020-01-01T00:00:00.000Z</td>
+  <td>StatusDate: 2026-11-30T00:00:00.000Z, StatusNumber: 1, StatusText: launches</td>
+  <td>https://store.epicgames.com/p/surgeon-simulator-2</td>
+  <td></td>
+  <td>Simulation</td>
+  <td>action, comedy, party, puzzle</td>
+  <td>Bossa Studios</td>
+  <td>Atari</td>
+  <td></td>
+  <td></td>
+  <td>wine</td>
+  <td></td>
+  <td></td>
+  <td>2026-11-30T00:00:00.000Z</td>
+  <td>127355</td>
 </tr>
 <tr>
   <td>373</td>

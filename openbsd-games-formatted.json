@@ -4380,6 +4380,38 @@
     "Year": "2017-01-01T00:00:00.000Z"
   },
   {
+    "Added": "2026-11-30T00:00:00.000Z",
+    "Dev": "Crytek Studios",
+    "Engine": "CryEngine",
+    "Game": "Crysis",
+    "Genre": [
+      "FPS"
+    ],
+    "Hints": "",
+    "Id": "759",
+    "IgdbId": "296",
+    "Pub": "Electronic Arts",
+    "Runtime": "wine",
+    "Setup": "",
+    "Status": {
+      "StatusComment": "",
+      "StatusDate": "2026-11-30T00:00:00.000Z",
+      "StatusNumber": "1",
+      "StatusText": "launches"
+    },
+    "Store": [
+      "https://www.gog.com/en/game/crysis"
+    ],
+    "Tags": [
+      "atmospheric",
+      "classic",
+      "scifi",
+      "story-rich"
+    ],
+    "Version": "",
+    "Year": "2007-01-01T00:00:00.000Z"
+  },
+  {
     "Added": "2022-04-16T00:00:00.000Z",
     "Dev": "Andrew Willman",
     "Engine": "FNA",
@@ -5134,6 +5166,38 @@
     "Updated": "2025-08-23T00:00:00.000Z",
     "Version": "",
     "Year": "1993-01-01T00:00:00.000Z"
+  },
+  {
+    "Added": "2026-11-30T00:00:00.000Z",
+    "Dev": "Silent Dreams",
+    "Engine": "",
+    "Game": "Dead Age 2",
+    "Genre": [
+      "RPG"
+    ],
+    "Hints": "",
+    "Id": "766",
+    "IgdbId": "127098",
+    "Pub": "Headup",
+    "Runtime": "wine",
+    "Setup": "",
+    "Status": {
+      "StatusComment": "",
+      "StatusDate": "2026-11-30T00:00:00.000Z",
+      "StatusNumber": "1",
+      "StatusText": "launches"
+    },
+    "Store": [
+      "https://www.gog.com/en/game/dead_age_2"
+    ],
+    "Tags": [
+      "casual",
+      "survival",
+      "turn-based",
+      "zombie apocalypse"
+    ],
+    "Version": "",
+    "Year": "2020-01-01T00:00:00.000Z"
   },
   {
     "Added": "1970-01-01T00:00:00.000Z",
@@ -7611,6 +7675,37 @@
     "Year": ""
   },
   {
+    "Added": "2026-11-30T00:00:00.000Z",
+    "Dev": "Holyday Studios",
+    "Engine": "",
+    "Game": "Firestone - Idle Clicker Online RPG",
+    "Genre": [
+      "Auto-Battler"
+    ],
+    "Hints": "",
+    "Id": "763",
+    "IgdbId": "122429",
+    "Pub": "Holyday Studios",
+    "Runtime": "wine",
+    "Setup": "",
+    "Status": {
+      "StatusComment": "",
+      "StatusDate": "2026-11-30T00:00:00.000Z",
+      "StatusNumber": "1",
+      "StatusText": "launches"
+    },
+    "Store": [
+      "https://store.epicgames.com/p/firestone-online-idle-rpg-bfd04b"
+    ],
+    "Tags": [
+      "RPG",
+      "action",
+      "adventure"
+    ],
+    "Version": "",
+    "Year": "2023-01-01T00:00:00.000Z"
+  },
+  {
     "Added": "1970-01-01T00:00:00.000Z",
     "Dev": "Team2Bit",
     "Engine": "FNA",
@@ -9993,6 +10088,35 @@
     "Year": "2000-01-01T00:00:00.000Z"
   },
   {
+    "Added": "2026-11-30T00:00:00.000Z",
+    "Dev": "Codename Entertainment",
+    "Engine": "",
+    "Game": "Idle Champions of the Forgotten Realms",
+    "Genre": [
+      "Auto-Battler"
+    ],
+    "Hints": "",
+    "Id": "764",
+    "IgdbId": "43178",
+    "Pub": "Codename Entertainment",
+    "Runtime": "wine",
+    "Setup": "",
+    "Status": {
+      "StatusComment": "",
+      "StatusDate": "2026-11-30T00:00:00.000Z",
+      "StatusNumber": "1",
+      "StatusText": "launches"
+    },
+    "Store": [
+      "https://store.epicgames.com/p/idle-champions-of-the-forgotten-realms"
+    ],
+    "Tags": [
+      "strategy"
+    ],
+    "Version": "",
+    "Year": "2021-01-01T00:00:00.000Z"
+  },
+  {
     "Added": "2024-05-09T00:00:00.000Z",
     "Dev": "Dead Idle Games",
     "Engine": "Adventure Game Studio",
@@ -10143,6 +10267,38 @@
     "Updated": "2023-05-07T00:00:00.000Z",
     "Version": "",
     "Year": "2022-01-01T00:00:00.000Z"
+  },
+  {
+    "Added": "2026-11-30T00:00:00.000Z",
+    "Dev": "ByteRockers' Games",
+    "Engine": "",
+    "Game": "Insurmountable",
+    "Genre": [
+      "Rogue-Lite Survival"
+    ],
+    "Hints": "",
+    "Id": "761",
+    "IgdbId": "133846",
+    "Pub": "Daedalic Entertainment",
+    "Runtime": "wine",
+    "Setup": "",
+    "Status": {
+      "StatusComment": "",
+      "StatusDate": "2026-11-30T00:00:00.000Z",
+      "StatusNumber": "1",
+      "StatusText": "launches"
+    },
+    "Store": [
+      "https://store.epicgames.com/p/insurmountable-b02c31"
+    ],
+    "Tags": [
+      "indie",
+      "strategy",
+      "survival",
+      "turn-based"
+    ],
+    "Version": "",
+    "Year": "2021-01-01T00:00:00.000Z"
   },
   {
     "Added": "2024-09-27T00:00:00.000Z",
@@ -12022,6 +12178,36 @@
     "Year": "2024-01-01T00:00:00.000Z"
   },
   {
+    "Added": "2026-11-30T00:00:00.000Z",
+    "Dev": "Mad Mimic",
+    "Engine": "",
+    "Game": "Mark of the Deep",
+    "Genre": [
+      "Action Adventure"
+    ],
+    "Hints": "",
+    "Id": "767",
+    "IgdbId": "251771",
+    "Pub": "Light Up Group Limited",
+    "Runtime": "wine",
+    "Setup": "",
+    "Status": {
+      "StatusComment": "",
+      "StatusDate": "2026-11-30T00:00:00.000Z",
+      "StatusNumber": "1",
+      "StatusText": "launches"
+    },
+    "Store": [
+      "https://store.epicgames.com/p/mark-of-the-deep-f7dc08"
+    ],
+    "Tags": [
+      "exploration",
+      "indie"
+    ],
+    "Version": "",
+    "Year": "2025-01-01T00:00:00.000Z"
+  },
+  {
     "Added": "2023-07-22T00:00:00.000Z",
     "Dev": "Marvellous Soft",
     "Engine": "Love2D",
@@ -13491,6 +13677,36 @@
     "Year": "2022-01-01T00:00:00.000Z"
   },
   {
+    "Added": "2026-11-30T00:00:00.000Z",
+    "Dev": "KOEI TECMO GAMES CO., LTD.",
+    "Engine": "",
+    "Game": "Nioh",
+    "Genre": [
+      "Action RPG"
+    ],
+    "Hints": "",
+    "Id": "765",
+    "IgdbId": "12571",
+    "Pub": "KOEI TECMO GAMES CO., LTD.",
+    "Runtime": "wine",
+    "Setup": "",
+    "Status": {
+      "StatusComment": "",
+      "StatusDate": "2026-11-30T00:00:00.000Z",
+      "StatusNumber": "1",
+      "StatusText": "launches"
+    },
+    "Store": [
+      "https://store.epicgames.com/p/nioh-the-complete-edition"
+    ],
+    "Tags": [
+      "Eastern",
+      "souls-like"
+    ],
+    "Version": "",
+    "Year": "2017-01-01T00:00:00.000Z"
+  },
+  {
     "Added": "1970-01-01T00:00:00.000Z",
     "Dev": "Shiro Games",
     "Engine": "HashLink",
@@ -14606,14 +14822,15 @@
       "StatusText": "launches"
     },
     "Store": [
-      "https://www.gog.com/en/game/pillars_of_eternity_hero_edition"
+      "https://www.gog.com/en/game/pillars_of_eternity_hero_edition",
+      "https://store.epicgames.com/p/pillars-of-eternity"
     ],
     "Tags": [
       "atmospheric",
       "fantasy",
       "story-rich"
     ],
-    "Updated": "2026-11-23T00:00:00.000Z",
+    "Updated": "2026-11-30T00:00:00.000Z",
     "Version": "",
     "Year": "2015-01-01T00:00:00.000Z"
   },
@@ -15382,6 +15599,38 @@
     "Updated": "2023-05-07T00:00:00.000Z",
     "Version": "",
     "Year": "2022-01-01T00:00:00.000Z"
+  },
+  {
+    "Added": "2026-11-30T00:00:00.000Z",
+    "Dev": "Reikon Games",
+    "Engine": "",
+    "Game": "RUINER",
+    "Genre": [
+      "Twinstick Shooter"
+    ],
+    "Hints": "",
+    "Id": "768",
+    "IgdbId": "251771",
+    "Pub": "Devolver Digital",
+    "Runtime": "wine",
+    "Setup": "",
+    "Status": {
+      "StatusComment": "",
+      "StatusDate": "2026-11-30T00:00:00.000Z",
+      "StatusNumber": "1",
+      "StatusText": "launches"
+    },
+    "Store": [
+      "https://store.epicgames.com/p/ruiner"
+    ],
+    "Tags": [
+      "action",
+      "adventure",
+      "cyberpunk",
+      "scifi"
+    ],
+    "Version": "",
+    "Year": "2025-01-01T00:00:00.000Z"
   },
   {
     "Added": "2022-04-14T00:00:00.000Z",
@@ -16722,6 +16971,40 @@
     "Updated": "2023-05-07T00:00:00.000Z",
     "Version": "",
     "Year": "1998-01-01T00:00:00.000Z"
+  },
+  {
+    "Added": "2026-11-30T00:00:00.000Z",
+    "Dev": "Greylock Studio",
+    "Engine": "",
+    "Game": "Severed Steel",
+    "Genre": [
+      "FPS"
+    ],
+    "Hints": "",
+    "Id": "769",
+    "IgdbId": "152172",
+    "Pub": "Digerati",
+    "Runtime": "wine",
+    "Setup": "",
+    "Status": {
+      "StatusComment": "",
+      "StatusDate": "2026-11-30T00:00:00.000Z",
+      "StatusNumber": "1",
+      "StatusText": "launches"
+    },
+    "Store": [
+      "https://store.epicgames.com/p/severed-steel"
+    ],
+    "Tags": [
+      "action",
+      "cyberpunk",
+      "fast-paced",
+      "indie",
+      "scifi",
+      "stylish"
+    ],
+    "Version": "",
+    "Year": "2021-01-01T00:00:00.000Z"
   },
   {
     "Added": "2026-10-14T00:00:00.000Z",
@@ -18726,6 +19009,36 @@
     "Year": ""
   },
   {
+    "Added": "2026-11-30T00:00:00.000Z",
+    "Dev": "Uppercut Games Pty Ltd",
+    "Engine": "",
+    "Game": "Submerged: Hidden Depths",
+    "Genre": [
+      "Puzzle Adventure"
+    ],
+    "Hints": "",
+    "Id": "770",
+    "IgdbId": "141373",
+    "Pub": "Uppercut Games Pty Ltd",
+    "Runtime": "wine",
+    "Setup": "",
+    "Status": {
+      "StatusComment": "",
+      "StatusDate": "2026-11-30T00:00:00.000Z",
+      "StatusNumber": "1",
+      "StatusText": "launches"
+    },
+    "Store": [
+      "https://store.epicgames.com/p/submerged-hidden-depths-6065a1"
+    ],
+    "Tags": [
+      "colourful",
+      "exploration"
+    ],
+    "Version": "",
+    "Year": "2022-01-01T00:00:00.000Z"
+  },
+  {
     "Added": "2024-05-24T00:00:00.000Z",
     "Dev": "Devcats",
     "Engine": "Godot",
@@ -18821,6 +19134,37 @@
     "Updated": "2024-08-24T00:00:00.000Z",
     "Version": "1.2",
     "Year": "2019-01-01T00:00:00.000Z"
+  },
+  {
+    "Added": "2026-11-30T00:00:00.000Z",
+    "Dev": "Thunder Lotus",
+    "Engine": "",
+    "Game": "Sundered: Eldritch Edition",
+    "Genre": [
+      "Metroidvania"
+    ],
+    "Hints": "",
+    "Id": "771",
+    "IgdbId": "113102",
+    "Pub": "Thunder Lotus",
+    "Runtime": "wine",
+    "Setup": "",
+    "Status": {
+      "StatusComment": "",
+      "StatusDate": "2026-11-30T00:00:00.000Z",
+      "StatusNumber": "1",
+      "StatusText": "launches"
+    },
+    "Store": [
+      "https://store.epicgames.com/p/sundered-eldritch-edition"
+    ],
+    "Tags": [
+      "Lovecraftian",
+      "action",
+      "indie"
+    ],
+    "Version": "",
+    "Year": "2017-01-01T00:00:00.000Z"
   },
   {
     "Added": "1970-01-01T00:00:00.000Z",
@@ -19188,6 +19532,38 @@
     "Updated": "2026-10-13T00:00:00.000Z",
     "Version": "",
     "Year": "2018-01-01T00:00:00.000Z"
+  },
+  {
+    "Added": "2026-11-30T00:00:00.000Z",
+    "Dev": "Bossa Studios",
+    "Engine": "",
+    "Game": "Surgeon Simulator 2",
+    "Genre": [
+      "Simulation"
+    ],
+    "Hints": "",
+    "Id": "772",
+    "IgdbId": "127355",
+    "Pub": "Atari",
+    "Runtime": "wine",
+    "Setup": "",
+    "Status": {
+      "StatusComment": "",
+      "StatusDate": "2026-11-30T00:00:00.000Z",
+      "StatusNumber": "1",
+      "StatusText": "launches"
+    },
+    "Store": [
+      "https://store.epicgames.com/p/surgeon-simulator-2"
+    ],
+    "Tags": [
+      "action",
+      "comedy",
+      "party",
+      "puzzle"
+    ],
+    "Version": "",
+    "Year": "2020-01-01T00:00:00.000Z"
   },
   {
     "Added": "1970-01-01T00:00:00.000Z",
@@ -19602,6 +19978,36 @@
     "Updated": "2024-05-01T00:00:00.000Z",
     "Version": "",
     "Year": ""
+  },
+  {
+    "Added": "2026-11-30T00:00:00.000Z",
+    "Dev": "Bitfall Studios",
+    "Engine": "",
+    "Game": "TerraScape",
+    "Genre": [
+      "City Builder"
+    ],
+    "Hints": "",
+    "Id": "773",
+    "IgdbId": "239642",
+    "Pub": "Stray Fawn Publishing, Sidekick Publishing",
+    "Runtime": "wine",
+    "Setup": "",
+    "Status": {
+      "StatusComment": "",
+      "StatusDate": "2026-11-30T00:00:00.000Z",
+      "StatusNumber": "1",
+      "StatusText": "launches"
+    },
+    "Store": [
+      "https://store.epicgames.com/p/terrascape-2b12b1"
+    ],
+    "Tags": [
+      "puzzle",
+      "strategy"
+    ],
+    "Version": "",
+    "Year": "2024-01-01T00:00:00.000Z"
   },
   {
     "Added": "2023-07-22T00:00:00.000Z",
@@ -20549,6 +20955,37 @@
     "Year": "2023-01-01T00:00:00.000Z"
   },
   {
+    "Added": "2026-11-30T00:00:00.000Z",
+    "Dev": "Jackbox Games",
+    "Engine": "",
+    "Game": "The Jackbox Party Pack",
+    "Genre": [
+      "Trivia"
+    ],
+    "Hints": "",
+    "Id": "762",
+    "IgdbId": "11529",
+    "Pub": "Jackbox Games",
+    "Runtime": "wine",
+    "Setup": "",
+    "Status": {
+      "StatusComment": "",
+      "StatusDate": "2026-11-30T00:00:00.000Z",
+      "StatusNumber": "1",
+      "StatusText": "launches"
+    },
+    "Store": [
+      "https://store.epicgames.com/p/jackbox-party-pack-1"
+    ],
+    "Tags": [
+      "casual",
+      "local multiplayer",
+      "party"
+    ],
+    "Version": "",
+    "Year": "2014-01-01T00:00:00.000Z"
+  },
+  {
     "Added": "2024-09-02T00:00:00.000Z",
     "Dev": "AuraTummyache",
     "Engine": "Godot",
@@ -20850,6 +21287,39 @@
     "Updated": "1970-01-01T00:00:00.000Z",
     "Version": "",
     "Year": "2013-01-01T00:00:00.000Z"
+  },
+  {
+    "Added": "2026-11-30T00:00:00.000Z",
+    "Dev": "Skybound Games",
+    "Engine": "",
+    "Game": "The Walking Dead: The Telltale Definitive Series",
+    "Genre": [
+      "Adventure"
+    ],
+    "Hints": "",
+    "Id": "760",
+    "IgdbId": "117514",
+    "Pub": "Skybound Games",
+    "Runtime": "wine",
+    "Setup": "",
+    "Status": {
+      "StatusComment": "",
+      "StatusDate": "2026-11-30T00:00:00.000Z",
+      "StatusNumber": "1",
+      "StatusText": "launches"
+    },
+    "Store": [
+      "https://www.gog.com/en/game/the_walking_dead_the_telltale_definitive_series"
+    ],
+    "Tags": [
+      "difficult decisions",
+      "horror",
+      "story-rich",
+      "survival",
+      "zombies"
+    ],
+    "Version": "",
+    "Year": "2020-01-01T00:00:00.000Z"
   },
   {
     "Added": "2026-10-16T00:00:00.000Z",

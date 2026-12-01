@@ -75,6 +75,25 @@
   <td>137206</td>
 </tr>
 <tr>
+  <td>767</td>
+  <td>Mark of the Deep</td>
+  <td>2025-01-01T00:00:00.000Z</td>
+  <td>StatusDate: 2026-11-30T00:00:00.000Z, StatusNumber: 1, StatusText: launches</td>
+  <td>https://store.epicgames.com/p/mark-of-the-deep-f7dc08</td>
+  <td></td>
+  <td>Action Adventure</td>
+  <td>exploration, indie</td>
+  <td>Mad Mimic</td>
+  <td>Light Up Group Limited</td>
+  <td></td>
+  <td></td>
+  <td>wine</td>
+  <td></td>
+  <td></td>
+  <td>2026-11-30T00:00:00.000Z</td>
+  <td>251771</td>
+</tr>
+<tr>
   <td>226</td>
   <td>Marvellous Inc.</td>
   <td>1.3.3</td>

@@ -13539,7 +13539,7 @@ Id	753
 Engine
 Setup
 Runtime	wine
-Store	https://www.gog.com/en/game/pillars_of_eternity_hero_edition
+Store	https://www.gog.com/en/game/pillars_of_eternity_hero_edition https://store.epicgames.com/p/pillars-of-eternity
 Hints
 Genre	RPG
 Tags	fantasy, story-rich, atmospheric
@@ -13549,7 +13549,7 @@ Pub	Obsidian Entertainment
 Version
 Status	1 (2026-11-23)
 Added	2026-11-23
-Updated	2026-11-23
+Updated	2026-11-30
 IgdbId	1593
 
 Game	Pillars of Eternity II
@@ -13640,3 +13640,258 @@ Version	1.7.2
 Status	5 (2026-11-27)
 Added	2026-11-27
 IgdbId	269565
+
+Game	Crysis
+Id	759
+Engine	CryEngine
+Setup
+Runtime	wine
+Store	https://www.gog.com/en/game/crysis
+Hints
+Genre	FPS
+Tags	scifi, story-rich, atmospheric, classic
+Year	2007
+Dev	Crytek Studios
+Pub	Electronic Arts
+Version
+Status	1 (2026-11-30)
+Added	2026-11-30
+IgdbId	296
+
+Game	The Walking Dead: The Telltale Definitive Series
+Id	760
+Engine
+Setup
+Runtime	wine
+Store	https://www.gog.com/en/game/the_walking_dead_the_telltale_definitive_series
+Hints
+Genre	Adventure
+Tags	zombies, story-rich, difficult decisions, horror, survival
+Year	2020
+Dev	Skybound Games
+Pub	Skybound Games
+Version
+Status	1 (2026-11-30)
+Added	2026-11-30
+IgdbId	117514
+
+Game	Insurmountable
+Id	761
+Engine
+Setup
+Runtime	wine
+Store	https://store.epicgames.com/p/insurmountable-b02c31
+Hints
+Genre	Rogue-Lite Survival
+Tags	strategy, survival, turn-based, indie
+Year	2021
+Dev	ByteRockers' Games
+Pub	Daedalic Entertainment
+Version
+Status	1 (2026-11-30)
+Added	2026-11-30
+IgdbId	133846
+
+Game	The Jackbox Party Pack
+Id	762
+Engine
+Setup
+Runtime	wine
+Store	https://store.epicgames.com/p/jackbox-party-pack-1
+Hints
+Genre	Trivia
+Tags	local multiplayer, party, casual
+Year	2014
+Dev	Jackbox Games
+Pub	Jackbox Games
+Version
+Status	1 (2026-11-30)
+Added	2026-11-30
+IgdbId	11529
+
+Game	Firestone - Idle Clicker Online RPG
+Id	763
+Engine
+Setup
+Runtime	wine
+Store	https://store.epicgames.com/p/firestone-online-idle-rpg-bfd04b
+Hints
+Genre	Auto-Battler
+Tags	action, adventure, RPG
+Year	2023
+Dev	Holyday Studios
+Pub	Holyday Studios
+Version
+Status	1 (2026-11-30)
+Added	2026-11-30
+IgdbId	122429
+
+Game	Idle Champions of the Forgotten Realms
+Id	764
+Engine
+Setup
+Runtime	wine
+Store	https://store.epicgames.com/p/idle-champions-of-the-forgotten-realms
+Hints
+Genre	Auto-Battler
+Tags	strategy
+Year	2021
+Dev	Codename Entertainment
+Pub	Codename Entertainment
+Version
+Status	1 (2026-11-30)
+Added	2026-11-30
+IgdbId	43178
+
+Game	Nioh
+Id	765
+Engine
+Setup
+Runtime	wine
+Store	https://store.epicgames.com/p/nioh-the-complete-edition
+Hints
+Genre	Action RPG
+Tags	Eastern, souls-like
+Year	2017
+Dev	KOEI TECMO GAMES CO., LTD.
+Pub	KOEI TECMO GAMES CO., LTD.
+Version
+Status	1 (2026-11-30)
+Added	2026-11-30
+IgdbId	12571
+
+Game	Dead Age 2
+Id	766
+Engine
+Setup
+Runtime	wine
+Store	https://www.gog.com/en/game/dead_age_2
+Hints
+Genre	RPG
+Tags	zombie apocalypse, survival, turn-based, casual
+Year	2020
+Dev	Silent Dreams
+Pub	Headup
+Version
+Status	1 (2026-11-30)
+Added	2026-11-30
+IgdbId	127098
+
+Game	Mark of the Deep
+Id	767
+Engine
+Setup
+Runtime	wine
+Store	https://store.epicgames.com/p/mark-of-the-deep-f7dc08
+Hints
+Genre	Action Adventure
+Tags	exploration, indie
+Year	2025
+Dev	Mad Mimic
+Pub	Light Up Group Limited
+Version
+Status	1 (2026-11-30)
+Added	2026-11-30
+IgdbId	251771
+
+Game	RUINER
+Id	768
+Engine
+Setup
+Runtime	wine
+Store	https://store.epicgames.com/p/ruiner
+Hints
+Genre	Twinstick Shooter
+Tags	scifi, cyberpunk, action, adventure
+Year	2025
+Dev	Reikon Games
+Pub	Devolver Digital
+Version
+Status	1 (2026-11-30)
+Added	2026-11-30
+IgdbId	251771
+
+Game	Severed Steel
+Id	769
+Engine
+Setup
+Runtime	wine
+Store	https://store.epicgames.com/p/severed-steel
+Hints
+Genre	FPS
+Tags	scifi, cyberpunk, stylish, fast-paced, action, indie
+Year	2021
+Dev	Greylock Studio
+Pub	Digerati
+Version
+Status	1 (2026-11-30)
+Added	2026-11-30
+IgdbId	152172
+
+Game	Submerged: Hidden Depths
+Id	770
+Engine
+Setup
+Runtime	wine
+Store	https://store.epicgames.com/p/submerged-hidden-depths-6065a1
+Hints
+Genre	Puzzle Adventure
+Tags	exploration, colourful
+Year	2022
+Dev	Uppercut Games Pty Ltd
+Pub	Uppercut Games Pty Ltd
+Version
+Status	1 (2026-11-30)
+Added	2026-11-30
+IgdbId	141373
+
+Game	Sundered: Eldritch Edition
+Id	771
+Engine
+Setup
+Runtime	wine
+Store	https://store.epicgames.com/p/sundered-eldritch-edition
+Hints
+Genre	Metroidvania
+Tags	indie, action, Lovecraftian
+Year	2017
+Dev	Thunder Lotus
+Pub	Thunder Lotus
+Version
+Status	1 (2026-11-30)
+Added	2026-11-30
+IgdbId	113102
+
+Game	Surgeon Simulator 2
+Id	772
+Engine
+Setup
+Runtime	wine
+Store	https://store.epicgames.com/p/surgeon-simulator-2
+Hints
+Genre	Simulation
+Tags	action, comedy, party, puzzle
+Year	2020
+Dev	Bossa Studios
+Pub	Atari
+Version
+Status	1 (2026-11-30)
+Added	2026-11-30
+IgdbId	127355
+
+Game	TerraScape
+Id	773
+Engine
+Setup
+Runtime	wine
+Store	https://store.epicgames.com/p/terrascape-2b12b1
+Hints
+Genre	City Builder
+Tags	strategy, puzzle
+Year	2024
+Dev	Bitfall Studios
+Pub	Stray Fawn Publishing, Sidekick Publishing
+Version
+Status	1 (2026-11-30)
+Added	2026-11-30
+IgdbId	239642

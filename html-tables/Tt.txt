@@ -208,6 +208,25 @@
   <td>211232</td>
 </tr>
 <tr>
+  <td>773</td>
+  <td>TerraScape</td>
+  <td>2024-01-01T00:00:00.000Z</td>
+  <td>StatusDate: 2026-11-30T00:00:00.000Z, StatusNumber: 1, StatusText: launches</td>
+  <td>https://store.epicgames.com/p/terrascape-2b12b1</td>
+  <td></td>
+  <td>City Builder</td>
+  <td>puzzle, strategy</td>
+  <td>Bitfall Studios</td>
+  <td>Stray Fawn Publishing, Sidekick Publishing</td>
+  <td></td>
+  <td></td>
+  <td>wine</td>
+  <td></td>
+  <td></td>
+  <td>2026-11-30T00:00:00.000Z</td>
+  <td>239642</td>
+</tr>
+<tr>
   <td>380</td>
   <td>Terraforming Earth</td>
   <td>1.4.12</td>
@@ -778,6 +797,25 @@
   <td>253594</td>
 </tr>
 <tr>
+  <td>762</td>
+  <td>The Jackbox Party Pack</td>
+  <td>2014-01-01T00:00:00.000Z</td>
+  <td>StatusDate: 2026-11-30T00:00:00.000Z, StatusNumber: 1, StatusText: launches</td>
+  <td>https://store.epicgames.com/p/jackbox-party-pack-1</td>
+  <td></td>
+  <td>Trivia</td>
+  <td>casual, local multiplayer, party</td>
+  <td>Jackbox Games</td>
+  <td>Jackbox Games</td>
+  <td></td>
+  <td></td>
+  <td>wine</td>
+  <td></td>
+  <td></td>
+  <td>2026-11-30T00:00:00.000Z</td>
+  <td>11529</td>
+</tr>
+<tr>
   <td>476</td>
   <td>The Last Craftsman</td>
   <td></td>
@@ -966,6 +1004,25 @@
   <td>1970-01-01T00:00:00.000Z</td>
   <td>1970-01-01T00:00:00.000Z</td>
   <td>62830</td>
+</tr>
+<tr>
+  <td>760</td>
+  <td>The Walking Dead: The Telltale Definitive Series</td>
+  <td>2020-01-01T00:00:00.000Z</td>
+  <td>StatusDate: 2026-11-30T00:00:00.000Z, StatusNumber: 1, StatusText: launches</td>
+  <td>https://www.gog.com/en/game/the_walking_dead_the_telltale_definitive_series</td>
+  <td></td>
+  <td>Adventure</td>
+  <td>difficult decisions, horror, story-rich, survival, zombies</td>
+  <td>Skybound Games</td>
+  <td>Skybound Games</td>
+  <td></td>
+  <td></td>
+  <td>wine</td>
+  <td></td>
+  <td></td>
+  <td>2026-11-30T00:00:00.000Z</td>
+  <td>117514</td>
 </tr>
 <tr>
   <td>674</td>

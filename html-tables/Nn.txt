@@ -170,6 +170,25 @@
   <td>152450</td>
 </tr>
 <tr>
+  <td>765</td>
+  <td>Nioh</td>
+  <td>2017-01-01T00:00:00.000Z</td>
+  <td>StatusDate: 2026-11-30T00:00:00.000Z, StatusNumber: 1, StatusText: launches</td>
+  <td>https://store.epicgames.com/p/nioh-the-complete-edition</td>
+  <td></td>
+  <td>Action RPG</td>
+  <td>Eastern, souls-like</td>
+  <td>KOEI TECMO GAMES CO., LTD.</td>
+  <td>KOEI TECMO GAMES CO., LTD.</td>
+  <td></td>
+  <td></td>
+  <td>wine</td>
+  <td></td>
+  <td></td>
+  <td>2026-11-30T00:00:00.000Z</td>
+  <td>12571</td>
+</tr>
+<tr>
   <td>254</td>
   <td>Northgard</td>
   <td></td>
