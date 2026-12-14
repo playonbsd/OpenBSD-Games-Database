@@ -118,7 +118,7 @@ Adhere to the following order of keys:
 Planned:
 - [x] json
 - [x] csv
-- [ ] html table
+- [x] html table
 - [ ] text table
 - [ ] gemini/gemtext export
 
