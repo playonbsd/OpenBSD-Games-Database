@@ -14543,3 +14543,21 @@ Status	1 (2026-12-15)
 Added	2026-12-15
 Updated	2026-12-15
 IgdbId	145822
+
+Game	The Elder Scrolls II: Daggerfall
+Id	810
+Engine
+Setup
+Runtime	Daggerfall Unity via wine
+Store	https://www.gog.com/en/game/the_elder_scrolls_chapter_ii_daggerfall https://store.steampowered.com/app/1812390/The_Elder_Scrolls_II_Daggerfall/
+Hints	Daggerfall unity at: https://github.com/Interkarma/daggerfall-unity
+Genre	RPG
+Tags	classic, large world, free, open-world, fantasy
+Year	1996
+Dev	Bethesda Softworks
+Pub	Bethesda Softworks
+Version
+Status	1 (2026-12-15)
+Added	2026-12-15
+Updated	2026-12-15
+IgdbId	53

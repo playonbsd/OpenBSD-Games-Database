@@ -21617,6 +21617,41 @@
     "Year": "2017-01-01T00:00:00.000Z"
   },
   {
+    "Added": "2026-12-15T00:00:00.000Z",
+    "Dev": "Bethesda Softworks",
+    "Engine": "",
+    "Game": "The Elder Scrolls II: Daggerfall",
+    "Genre": [
+      "RPG"
+    ],
+    "Hints": "Daggerfall unity at: https://github.com/Interkarma/daggerfall-unity",
+    "Id": "810",
+    "IgdbId": "53",
+    "Pub": "Bethesda Softworks",
+    "Runtime": "Daggerfall Unity via wine",
+    "Setup": "",
+    "Status": {
+      "StatusComment": "",
+      "StatusDate": "2026-12-15T00:00:00.000Z",
+      "StatusNumber": "1",
+      "StatusText": "launches"
+    },
+    "Store": [
+      "https://www.gog.com/en/game/the_elder_scrolls_chapter_ii_daggerfall",
+      "https://store.steampowered.com/app/1812390/The_Elder_Scrolls_II_Daggerfall/"
+    ],
+    "Tags": [
+      "classic",
+      "fantasy",
+      "free",
+      "large world",
+      "open-world"
+    ],
+    "Updated": "2026-12-15T00:00:00.000Z",
+    "Version": "",
+    "Year": "1996-01-01T00:00:00.000Z"
+  },
+  {
     "Added": "1970-01-01T00:00:00.000Z",
     "Dev": "Bethesda Game Studios",
     "Engine": "NetImmerse",

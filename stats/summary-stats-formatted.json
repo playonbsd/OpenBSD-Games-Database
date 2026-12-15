@@ -219,7 +219,7 @@
       "2026-11-27T00:00:00.000Z": 1,
       "2026-11-30T00:00:00.000Z": 15,
       "2026-12-12T00:00:00.000Z": 1,
-      "2026-12-15T00:00:00.000Z": 35
+      "2026-12-15T00:00:00.000Z": 36
     },
     "Year": {
       "1970-01-01T00:00:00.000Z": 284,
@@ -228,7 +228,7 @@
       "2023-01-01T00:00:00.000Z": 75,
       "2024-01-01T00:00:00.000Z": 96,
       "2025-01-01T00:00:00.000Z": 31,
-      "2026-01-01T00:00:00.000Z": 264
+      "2026-01-01T00:00:00.000Z": 265
     },
     "YearMonth": {
       "1970-01-01T00:00:00.000Z": 284,
@@ -283,7 +283,7 @@
       "2026-09-01T00:00:00.000Z": 17,
       "2026-10-01T00:00:00.000Z": 84,
       "2026-11-01T00:00:00.000Z": 62,
-      "2026-12-01T00:00:00.000Z": 36
+      "2026-12-01T00:00:00.000Z": 37
     }
   },
   "Engine": {
@@ -1158,7 +1158,8 @@
     "ScourgeBringer",
     "We Were Here Together",
     "Catlateral Damage: Remeowstered",
-    "Hero's Hour"
+    "Hero's Hour",
+    "The Elder Scrolls II: Daggerfall"
   ],
   "Genre": {
     "2.5D Platformer": 1,
@@ -1248,7 +1249,7 @@
     "Puzzle Game": 13,
     "Puzzle Platformer": 19,
     "Puzzler": 11,
-    "RPG": 47,
+    "RPG": 48,
     "RTS": 16,
     "Racing": 3,
     "Real-time strategy": 1,
@@ -1583,19 +1584,19 @@
       "2026-11-29T00:00:00.000Z": 1,
       "2026-11-30T00:00:00.000Z": 15,
       "2026-12-12T00:00:00.000Z": 2,
-      "2026-12-15T00:00:00.000Z": 38
+      "2026-12-15T00:00:00.000Z": 39
     },
     "Rating": {
       "completable": 25,
       "doesn't launch": 8,
       "intermediate bugs": 7,
-      "launches": 612,
+      "launches": 613,
       "major bugs": 21,
       "minor bugs": 2
     },
     "RatingNum": {
       "0": 8,
-      "1": 612,
+      "1": 613,
       "2": 21,
       "3": 7,
       "4": 2,
@@ -1616,14 +1617,14 @@
     "https://mmr.quarkrobot.com/": 1,
     "https://playism.com/": 2,
     "https://store.epicgames.com/": 57,
-    "https://store.steampowered.com/": 565,
+    "https://store.steampowered.com/": 566,
     "https://vgperson.com/": 1,
     "https://www.aedemphia-rpg.net/": 1,
     "https://www.amazon.com/": 1,
     "https://www.atthegatesgame.com/": 1,
     "https://www.ebay.com/": 1,
     "https://www.epicgames.com/": 1,
-    "https://www.gog.com/": 256,
+    "https://www.gog.com/": 257,
     "https://www.humblebundle.com/": 76,
     "https://www.puppygames.net/": 1,
     "https://www.runescape.com/": 1,
@@ -1703,7 +1704,7 @@
     "choices matter": 2,
     "cinematic": 1,
     "city builder": 2,
-    "classic": 27,
+    "classic": 28,
     "clever": 1,
     "co-op": 7,
     "collection": 2,
@@ -1751,7 +1752,7 @@
     "factory building": 1,
     "family-friendly": 2,
     "fangame": 2,
-    "fantasy": 49,
+    "fantasy": 50,
     "farming": 1,
     "fast": 2,
     "fast-paced": 3,
@@ -1762,7 +1763,7 @@
     "first-person": 17,
     "flower": 1,
     "flying": 2,
-    "free": 48,
+    "free": 49,
     "free-to-play": 2,
     "freetoplay": 2,
     "freeware": 2,
@@ -1801,6 +1802,7 @@
     "inuit": 1,
     "inventory management": 1,
     "investigation": 7,
+    "large world": 1,
     "lego": 1,
     "level editor": 1,
     "life sim": 1,
@@ -1853,7 +1855,7 @@
     "open world": 4,
     "open-source": 3,
     "open-source engine": 2,
-    "open-world": 9,
+    "open-world": 10,
     "openworld": 2,
     "over-the-top": 2,
     "parkour": 1,
@@ -2163,7 +2165,7 @@
       "2026-11-29T00:00:00.000Z": 1,
       "2026-11-30T00:00:00.000Z": 1,
       "2026-12-12T00:00:00.000Z": 2,
-      "2026-12-15T00:00:00.000Z": 39
+      "2026-12-15T00:00:00.000Z": 40
     },
     "Year": {
       "1970-01-01T00:00:00.000Z": 109,
@@ -2171,7 +2173,7 @@
       "2023-01-01T00:00:00.000Z": 286,
       "2024-01-01T00:00:00.000Z": 103,
       "2025-01-01T00:00:00.000Z": 35,
-      "2026-01-01T00:00:00.000Z": 258
+      "2026-01-01T00:00:00.000Z": 259
     },
     "YearMonth": {
       "1970-01-01T00:00:00.000Z": 109,
@@ -2213,7 +2215,7 @@
       "2026-09-01T00:00:00.000Z": 18,
       "2026-10-01T00:00:00.000Z": 81,
       "2026-11-01T00:00:00.000Z": 48,
-      "2026-12-01T00:00:00.000Z": 41
+      "2026-12-01T00:00:00.000Z": 42
     }
   },
   "Year": {
@@ -2223,7 +2225,7 @@
     "1993": 7,
     "1994": 10,
     "1995": 6,
-    "1996": 9,
+    "1996": 10,
     "1997": 12,
     "1998": 5,
     "1999": 7,

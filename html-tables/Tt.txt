@@ -569,6 +569,25 @@
   <td>20582</td>
 </tr>
 <tr>
+  <td>810</td>
+  <td>The Elder Scrolls II: Daggerfall</td>
+  <td></td>
+  <td>StatusDate: 2026-12-15T00:00:00.000Z, StatusNumber: 1, StatusText: launches</td>
+  <td>https://www.gog.com/en/game/the_elder_scrolls_chapter_ii_daggerfall, https://store.steampowered.com/app/1812390/The_Elder_Scrolls_II_Daggerfall/</td>
+  <td>Daggerfall unity at: https://github.com/Interkarma/daggerfall-unity</td>
+  <td>RPG</td>
+  <td>classic, fantasy, free, large world, open-world</td>
+  <td>Bethesda Softworks</td>
+  <td>Bethesda Softworks</td>
+  <td></td>
+  <td></td>
+  <td>Daggerfall Unity via wine</td>
+  <td>1996-01-01T00:00:00.000Z</td>
+  <td>2026-12-15T00:00:00.000Z</td>
+  <td>2026-12-15T00:00:00.000Z</td>
+  <td>53</td>
+</tr>
+<tr>
   <td>121</td>
   <td>The Elder Scrolls III: Morrowind</td>
   <td></td>
