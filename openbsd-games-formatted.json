@@ -773,9 +773,9 @@
     "Setup": "",
     "Status": {
       "StatusComment": "",
-      "StatusDate": "2026-11-21T00:00:00.000Z",
-      "StatusNumber": "1",
-      "StatusText": "launches"
+      "StatusDate": "2026-12-12T00:00:00.000Z",
+      "StatusNumber": "5",
+      "StatusText": "completable"
     },
     "Store": [
       "https://store.steampowered.com/app/270880/American_Truck_Simulator/"
@@ -785,7 +785,7 @@
       "open-world",
       "simulation"
     ],
-    "Updated": "2026-11-21T00:00:00.000Z",
+    "Updated": "2026-12-12T00:00:00.000Z",
     "Version": "",
     "Year": "2016-01-01T00:00:00.000Z"
   },
@@ -7165,6 +7165,38 @@
     "Updated": "1970-01-01T00:00:00.000Z",
     "Version": "",
     "Year": "2000-01-01T00:00:00.000Z"
+  },
+  {
+    "Added": "2026-12-12T00:00:00.000Z",
+    "Dev": "SCS Software",
+    "Engine": "",
+    "Game": "Euro Truck Simulator 2",
+    "Genre": [
+      "Driving Simulator"
+    ],
+    "Hints": "",
+    "Id": "774",
+    "IgdbId": "3070",
+    "Pub": "SCS Software",
+    "Runtime": "wine",
+    "Setup": "",
+    "Status": {
+      "StatusComment": "",
+      "StatusDate": "2026-12-12T00:00:00.000Z",
+      "StatusNumber": "5",
+      "StatusText": "completable"
+    },
+    "Store": [
+      "https://store.steampowered.com/app/227300/Euro_Truck_Simulator_2/"
+    ],
+    "Tags": [
+      "casual",
+      "open-world",
+      "simulation"
+    ],
+    "Updated": "2026-12-12T00:00:00.000Z",
+    "Version": "",
+    "Year": "2012-01-01T00:00:00.000Z"
   },
   {
     "Added": "2026-11-04T00:00:00.000Z",

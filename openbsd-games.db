@@ -13079,9 +13079,9 @@ Year	2016
 Dev	SCS Software
 Pub	SCS Software
 Version
-Status	1 (2026-11-21)
+Status	5 (2026-12-12)
 Added	2026-11-21
-Updated	2026-11-21
+Updated	2026-12-12
 IgdbId	9667
 
 Game	Aquanox Deep Descent
@@ -13895,3 +13895,21 @@ Version
 Status	1 (2026-11-30)
 Added	2026-11-30
 IgdbId	239642
+
+Game	Euro Truck Simulator 2
+Id	774
+Engine
+Setup
+Runtime	wine
+Store	https://store.steampowered.com/app/227300/Euro_Truck_Simulator_2/
+Hints
+Genre	Driving Simulator
+Tags	open-world, simulation, casual
+Year	2012
+Dev	SCS Software
+Pub	SCS Software
+Version
+Status	5 (2026-12-12)
+Added	2026-12-12
+Updated	2026-12-12
+IgdbId	3070
