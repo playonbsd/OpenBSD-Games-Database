@@ -151,6 +151,25 @@
   <td>144554</td>
 </tr>
 <tr>
+  <td>782</td>
+  <td>Ikenfell</td>
+  <td></td>
+  <td>StatusDate: 2026-12-15T00:00:00.000Z, StatusNumber: 1, StatusText: launches</td>
+  <td>https://www.gog.com/en/game/ikenfell</td>
+  <td></td>
+  <td>RPG</td>
+  <td>fantasy, female protagonist, indie, turn-based</td>
+  <td>Happy Ray Games</td>
+  <td>Humble Games</td>
+  <td></td>
+  <td></td>
+  <td>wine</td>
+  <td>2020-01-01T00:00:00.000Z</td>
+  <td>2026-12-15T00:00:00.000Z</td>
+  <td>2026-12-15T00:00:00.000Z</td>
+  <td>23873</td>
+</tr>
+<tr>
   <td>437</td>
   <td>Immortals Must Die</td>
   <td>1.1.1</td>

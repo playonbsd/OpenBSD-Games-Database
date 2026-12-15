@@ -227,6 +227,25 @@
   <td>153876</td>
 </tr>
 <tr>
+  <td>803</td>
+  <td>Nuclear Throne</td>
+  <td></td>
+  <td>StatusDate: 2026-12-15T00:00:00.000Z, StatusNumber: 1, StatusText: launches</td>
+  <td>https://store.epicgames.com/p/nuclear-throne</td>
+  <td></td>
+  <td>Action Roguelite</td>
+  <td>RPG, scifi</td>
+  <td>Vlambeer</td>
+  <td>Vlambeer</td>
+  <td></td>
+  <td></td>
+  <td>wine</td>
+  <td>2015-01-01T00:00:00.000Z</td>
+  <td>2026-12-15T00:00:00.000Z</td>
+  <td>2026-12-15T00:00:00.000Z</td>
+  <td>3227</td>
+</tr>
+<tr>
   <td>589</td>
   <td>no signal</td>
   <td></td>

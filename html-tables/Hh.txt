@@ -227,6 +227,25 @@
   <td>8419</td>
 </tr>
 <tr>
+  <td>809</td>
+  <td>Hero's Hour</td>
+  <td></td>
+  <td>StatusDate: 2026-12-15T00:00:00.000Z, StatusNumber: 1, StatusText: launches</td>
+  <td>https://thingonitsown.itch.io/heros-hour</td>
+  <td></td>
+  <td>Strategy</td>
+  <td>adventure, indie, real-time, turn-based</td>
+  <td>ThingOnItsOwn</td>
+  <td>ThingOnItsOwn</td>
+  <td></td>
+  <td></td>
+  <td>wine</td>
+  <td>2021-01-01T00:00:00.000Z</td>
+  <td>2026-12-15T00:00:00.000Z</td>
+  <td>2026-12-15T00:00:00.000Z</td>
+  <td>145822</td>
+</tr>
+<tr>
   <td>175</td>
   <td>Heroes of Loot</td>
   <td></td>

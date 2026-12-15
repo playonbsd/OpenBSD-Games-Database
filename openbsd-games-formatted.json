@@ -230,6 +230,40 @@
     "Year": "2014-01-01T00:00:00.000Z"
   },
   {
+    "Added": "2026-12-15T00:00:00.000Z",
+    "Dev": "Asobo Studios",
+    "Engine": "",
+    "Game": "A Plague Tale: Innocence",
+    "Genre": [
+      "Action Adventure"
+    ],
+    "Hints": "",
+    "Id": "789",
+    "IgdbId": "27316",
+    "Pub": "Focus Entertainment",
+    "Runtime": "wine",
+    "Setup": "",
+    "Status": {
+      "StatusComment": "",
+      "StatusDate": "2026-12-15T00:00:00.000Z",
+      "StatusNumber": "1",
+      "StatusText": "launches"
+    },
+    "Store": [
+      "https://www.gog.com/en/game/a_plague_tale_innocence"
+    ],
+    "Tags": [
+      "France",
+      "atmospheric",
+      "female protagonist",
+      "stealth",
+      "story-rich"
+    ],
+    "Updated": "2026-12-15T00:00:00.000Z",
+    "Version": "",
+    "Year": "2019-01-01T00:00:00.000Z"
+  },
+  {
     "Added": "2024-09-25T00:00:00.000Z",
     "Dev": "Hempuli",
     "Engine": "Love2D",
@@ -1849,17 +1883,17 @@
     "Genre": [
       "Dungeon Crawler"
     ],
-    "Hints": "",
+    "Hints": "previous native port 'barony' isn't maintainable, but runs in wine",
     "Id": "29",
     "IgdbId": "35189",
     "Pub": "",
-    "Runtime": "barony",
+    "Runtime": "wine",
     "Setup": "",
     "Status": {
       "StatusComment": "",
-      "StatusDate": "",
-      "StatusNumber": "",
-      "StatusText": ""
+      "StatusDate": "2026-12-15T00:00:00.000Z",
+      "StatusNumber": "1",
+      "StatusText": "launches"
     },
     "Store": [
       "https://www.gog.com/game/barony_cursed_edition",
@@ -1871,7 +1905,7 @@
       "indie",
       "open-source"
     ],
-    "Updated": "1970-01-01T00:00:00.000Z",
+    "Updated": "2026-12-15T00:00:00.000Z",
     "Version": "",
     "Year": "2015-01-01T00:00:00.000Z"
   },
@@ -2001,6 +2035,39 @@
     "Updated": "2024-07-14T00:00:00.000Z",
     "Version": "1.18.2",
     "Year": ""
+  },
+  {
+    "Added": "2026-12-15T00:00:00.000Z",
+    "Dev": "Alt Shift",
+    "Engine": "",
+    "Game": "Battlestar Galactica: Scattered Hopes",
+    "Genre": [
+      "RTS"
+    ],
+    "Hints": "",
+    "Id": "775",
+    "IgdbId": "361822",
+    "Pub": "DotEmu",
+    "Runtime": "wine",
+    "Setup": "",
+    "Status": {
+      "StatusComment": "",
+      "StatusDate": "2026-12-15T00:00:00.000Z",
+      "StatusNumber": "1",
+      "StatusText": "launches"
+    },
+    "Store": [
+      "https://www.gog.com/en/game/battlestar_galactica_scattered_hopes"
+    ],
+    "Tags": [
+      "atmospheric",
+      "indie",
+      "roguelite",
+      "scifi"
+    ],
+    "Updated": "2026-12-15T00:00:00.000Z",
+    "Version": "",
+    "Year": "2026-01-01T00:00:00.000Z"
   },
   {
     "Added": "2026-11-21T00:00:00.000Z",
@@ -2561,6 +2628,35 @@
     "Year": "1997-01-01T00:00:00.000Z"
   },
   {
+    "Added": "2026-12-15T00:00:00.000Z",
+    "Dev": "Monolith Productions",
+    "Engine": "",
+    "Game": "Blood: Fresh Supply",
+    "Genre": [
+      "FPS"
+    ],
+    "Hints": "delisted from GOG.com",
+    "Id": "776",
+    "IgdbId": "7644",
+    "Pub": "",
+    "Runtime": "wine",
+    "Setup": "",
+    "Status": {
+      "StatusComment": "",
+      "StatusDate": "2026-12-15T00:00:00.000Z",
+      "StatusNumber": "1",
+      "StatusText": "launches"
+    },
+    "Store": [],
+    "Tags": [
+      "cult classic",
+      "retro"
+    ],
+    "Updated": "2026-12-15T00:00:00.000Z",
+    "Version": "",
+    "Year": "2019-01-01T00:00:00.000Z"
+  },
+  {
     "Added": "2022-08-19T00:00:00.000Z",
     "Dev": "Castle Pixel",
     "Engine": "FNA",
@@ -2685,6 +2781,38 @@
     "Updated": "2024-09-22T00:00:00.000Z",
     "Version": "1.0.2",
     "Year": "2024-01-01T00:00:00.000Z"
+  },
+  {
+    "Added": "2026-12-15T00:00:00.000Z",
+    "Dev": "Sand Castles Studio",
+    "Engine": "",
+    "Game": "Bread & Fred",
+    "Genre": [
+      "Platformer"
+    ],
+    "Hints": "",
+    "Id": "799",
+    "IgdbId": "204524",
+    "Pub": "Atari",
+    "Runtime": "wine",
+    "Setup": "",
+    "Status": {
+      "StatusComment": "",
+      "StatusDate": "2026-12-15T00:00:00.000Z",
+      "StatusNumber": "1",
+      "StatusText": "launches"
+    },
+    "Store": [
+      "https://store.epicgames.com/p/bread-and-fred-1db362"
+    ],
+    "Tags": [
+      "casual",
+      "co-op",
+      "indie"
+    ],
+    "Updated": "2026-12-15T00:00:00.000Z",
+    "Version": "",
+    "Year": "2023-01-01T00:00:00.000Z"
   },
   {
     "Added": "1970-01-01T00:00:00.000Z",
@@ -3555,6 +3683,41 @@
     "Year": "2024-01-01T00:00:00.000Z"
   },
   {
+    "Added": "2026-12-15T00:00:00.000Z",
+    "Dev": "Manekoware",
+    "Engine": "",
+    "Game": "Catlateral Damage: Remeowstered",
+    "Genre": [
+      "Simulation"
+    ],
+    "Hints": "",
+    "Id": "808",
+    "IgdbId": "135589",
+    "Pub": "Manekoware",
+    "Runtime": "wine",
+    "Setup": "",
+    "Status": {
+      "StatusComment": "",
+      "StatusDate": "2026-12-15T00:00:00.000Z",
+      "StatusNumber": "1",
+      "StatusText": "launches"
+    },
+    "Store": [
+      "https://manekoware.itch.io/catlateral-damage-remeowstered"
+    ],
+    "Tags": [
+      "cats",
+      "colourful",
+      "first-person",
+      "funny",
+      "indie",
+      "physics"
+    ],
+    "Updated": "2026-12-15T00:00:00.000Z",
+    "Version": "",
+    "Year": "2021-01-01T00:00:00.000Z"
+  },
+  {
     "Added": "2026-02-18T00:00:00.000Z",
     "Dev": "Castle Pixel LLC.",
     "Engine": "FNA",
@@ -4024,6 +4187,38 @@
     "Updated": "1970-01-01T00:00:00.000Z",
     "Version": "",
     "Year": "1996-01-01T00:00:00.000Z"
+  },
+  {
+    "Added": "2026-12-15T00:00:00.000Z",
+    "Dev": "Zoetrope Interactive",
+    "Engine": "",
+    "Game": "Conarium",
+    "Genre": [
+      "Puzzle Game"
+    ],
+    "Hints": "",
+    "Id": "800",
+    "IgdbId": "24856",
+    "Pub": "Iceberg Interactive",
+    "Runtime": "wine",
+    "Setup": "",
+    "Status": {
+      "StatusComment": "",
+      "StatusDate": "2026-12-15T00:00:00.000Z",
+      "StatusNumber": "1",
+      "StatusText": "launches"
+    },
+    "Store": [
+      "https://store.epicgames.com/p/conarium"
+    ],
+    "Tags": [
+      "horror",
+      "indie",
+      "puzzle"
+    ],
+    "Updated": "2026-12-15T00:00:00.000Z",
+    "Version": "",
+    "Year": "2017-01-01T00:00:00.000Z"
   },
   {
     "Added": "2026-08-07T00:00:00.000Z",
@@ -5073,6 +5268,38 @@
     "Year": "2015-01-01T00:00:00.000Z"
   },
   {
+    "Added": "2026-12-15T00:00:00.000Z",
+    "Dev": "Gunfire Games",
+    "Engine": "",
+    "Game": "Darksiders III",
+    "Genre": [
+      "Action Adventure"
+    ],
+    "Hints": "",
+    "Id": "777",
+    "IgdbId": "28380",
+    "Pub": "THQ Nordic GmbH",
+    "Runtime": "wine",
+    "Setup": "",
+    "Status": {
+      "StatusComment": "",
+      "StatusDate": "2026-12-15T00:00:00.000Z",
+      "StatusNumber": "1",
+      "StatusText": "launches"
+    },
+    "Store": [
+      "https://www.gog.com/en/game/darksiders_iii"
+    ],
+    "Tags": [
+      "atmospheric",
+      "fantasy",
+      "story-rich"
+    ],
+    "Updated": "2026-12-15T00:00:00.000Z",
+    "Version": "",
+    "Year": "2018-01-01T00:00:00.000Z"
+  },
+  {
     "Added": "2024-05-02T00:00:00.000Z",
     "Dev": "MrEliptik",
     "Engine": "Godot",
@@ -5321,6 +5548,37 @@
     "Updated": "2026-10-15T00:00:00.000Z",
     "Version": "",
     "Year": "2022-01-01T00:00:00.000Z"
+  },
+  {
+    "Added": "2026-12-15T00:00:00.000Z",
+    "Dev": "Snowhound Games",
+    "Engine": "",
+    "Game": "Deep Sky Derelicts",
+    "Genre": [
+      "Tactical RPG"
+    ],
+    "Hints": "",
+    "Id": "778",
+    "IgdbId": "54793",
+    "Pub": "Fulqrum Publishing",
+    "Runtime": "wine",
+    "Setup": "",
+    "Status": {
+      "StatusComment": "",
+      "StatusDate": "2026-12-15T00:00:00.000Z",
+      "StatusNumber": "1",
+      "StatusText": "launches"
+    },
+    "Store": [
+      "https://www.gog.com/en/game/deep_sky_derelicts"
+    ],
+    "Tags": [
+      "indie",
+      "scifi"
+    ],
+    "Updated": "2026-12-15T00:00:00.000Z",
+    "Version": "",
+    "Year": "2018-01-01T00:00:00.000Z"
   },
   {
     "Added": "2023-09-24T00:00:00.000Z",
@@ -6359,6 +6617,38 @@
     "Updated": "2023-05-07T00:00:00.000Z",
     "Version": "1.04",
     "Year": "2023-01-01T00:00:00.000Z"
+  },
+  {
+    "Added": "2026-12-15T00:00:00.000Z",
+    "Dev": "Star Drifters",
+    "Engine": "",
+    "Game": "Driftland: The Magic Revival",
+    "Genre": [
+      "RTS"
+    ],
+    "Hints": "launches in Russian/Cyrillic by default (wine port bug)",
+    "Id": "779",
+    "IgdbId": "69455",
+    "Pub": "Star Drifters",
+    "Runtime": "wine",
+    "Setup": "",
+    "Status": {
+      "StatusComment": "",
+      "StatusDate": "2026-12-15T00:00:00.000Z",
+      "StatusNumber": "1",
+      "StatusText": "launches"
+    },
+    "Store": [
+      "https://www.gog.com/en/game/driftland_the_magic_revival"
+    ],
+    "Tags": [
+      "fantasy",
+      "management",
+      "strategy"
+    ],
+    "Updated": "2026-12-15T00:00:00.000Z",
+    "Version": "",
+    "Year": "2019-01-01T00:00:00.000Z"
   },
   {
     "Added": "2026-01-21T00:00:00.000Z",
@@ -9033,6 +9323,39 @@
     "Year": "2024-01-01T00:00:00.000Z"
   },
   {
+    "Added": "2026-12-15T00:00:00.000Z",
+    "Dev": "CD PROJEKT RED",
+    "Engine": "",
+    "Game": "Gwent: Rogue Mage",
+    "Genre": [
+      "Card Game"
+    ],
+    "Hints": "",
+    "Id": "781",
+    "IgdbId": "208307",
+    "Pub": "CD PROJEKT RED",
+    "Runtime": "wine",
+    "Setup": "",
+    "Status": {
+      "StatusComment": "",
+      "StatusDate": "2026-12-15T00:00:00.000Z",
+      "StatusNumber": "1",
+      "StatusText": "launches"
+    },
+    "Store": [
+      "https://www.gog.com/en/game/gwent_rogue_mage"
+    ],
+    "Tags": [
+      "fantasy",
+      "roguelite",
+      "strategy",
+      "turn-based"
+    ],
+    "Updated": "2026-12-15T00:00:00.000Z",
+    "Version": "",
+    "Year": "2022-01-01T00:00:00.000Z"
+  },
+  {
     "Added": "1970-01-01T00:00:00.000Z",
     "Dev": "Daisy Games",
     "Engine": "Godot",
@@ -9401,6 +9724,39 @@
     "Updated": "1970-01-01T00:00:00.000Z",
     "Version": "",
     "Year": "1994-01-01T00:00:00.000Z"
+  },
+  {
+    "Added": "2026-12-15T00:00:00.000Z",
+    "Dev": "ThingOnItsOwn",
+    "Engine": "",
+    "Game": "Hero's Hour",
+    "Genre": [
+      "Strategy"
+    ],
+    "Hints": "",
+    "Id": "809",
+    "IgdbId": "145822",
+    "Pub": "ThingOnItsOwn",
+    "Runtime": "wine",
+    "Setup": "",
+    "Status": {
+      "StatusComment": "",
+      "StatusDate": "2026-12-15T00:00:00.000Z",
+      "StatusNumber": "1",
+      "StatusText": "launches"
+    },
+    "Store": [
+      "https://thingonitsown.itch.io/heros-hour"
+    ],
+    "Tags": [
+      "adventure",
+      "indie",
+      "real-time",
+      "turn-based"
+    ],
+    "Updated": "2026-12-15T00:00:00.000Z",
+    "Version": "",
+    "Year": "2021-01-01T00:00:00.000Z"
   },
   {
     "Added": "2022-12-31T00:00:00.000Z",
@@ -10182,6 +10538,39 @@
     "Year": "2021-01-01T00:00:00.000Z"
   },
   {
+    "Added": "2026-12-15T00:00:00.000Z",
+    "Dev": "Happy Ray Games",
+    "Engine": "",
+    "Game": "Ikenfell",
+    "Genre": [
+      "RPG"
+    ],
+    "Hints": "",
+    "Id": "782",
+    "IgdbId": "23873",
+    "Pub": "Humble Games",
+    "Runtime": "wine",
+    "Setup": "",
+    "Status": {
+      "StatusComment": "",
+      "StatusDate": "2026-12-15T00:00:00.000Z",
+      "StatusNumber": "1",
+      "StatusText": "launches"
+    },
+    "Store": [
+      "https://www.gog.com/en/game/ikenfell"
+    ],
+    "Tags": [
+      "fantasy",
+      "female protagonist",
+      "indie",
+      "turn-based"
+    ],
+    "Updated": "2026-12-15T00:00:00.000Z",
+    "Version": "",
+    "Year": "2020-01-01T00:00:00.000Z"
+  },
+  {
     "Added": "2024-06-18T00:00:00.000Z",
     "Dev": "Charles Palva",
     "Engine": "Godot",
@@ -10888,7 +11277,7 @@
     "Genre": [
       "Adventure"
     ],
-    "Hints": "Director's Cut version not supported - it uses different, unsupported engine which shall not be named",
+    "Hints": "see separate entry for the Director's Cut version which uses a different engine",
     "Id": "204",
     "IgdbId": "18997",
     "Pub": "Raw Fury",
@@ -10908,6 +11297,40 @@
     "Updated": "2023-05-07T00:00:00.000Z",
     "Version": "",
     "Year": "2016-01-01T00:00:00.000Z"
+  },
+  {
+    "Added": "2026-12-15T00:00:00.000Z",
+    "Dev": "Clifftop Games",
+    "Engine": "",
+    "Game": "Kathy Rain: Director's Cut",
+    "Genre": [
+      "Point-and-Click Adventure"
+    ],
+    "Hints": "",
+    "Id": "783",
+    "IgdbId": "142770",
+    "Pub": "Raw Fury",
+    "Runtime": "wine",
+    "Setup": "",
+    "Status": {
+      "StatusComment": "",
+      "StatusDate": "2026-12-15T00:00:00.000Z",
+      "StatusNumber": "1",
+      "StatusText": "launches"
+    },
+    "Store": [
+      "https://www.gog.com/en/game/kathy_rain_directors_cut"
+    ],
+    "Tags": [
+      "atmospheric",
+      "female protagonist",
+      "indie",
+      "puzzle",
+      "story-rich"
+    ],
+    "Updated": "2026-12-15T00:00:00.000Z",
+    "Version": "",
+    "Year": "2021-01-01T00:00:00.000Z"
   },
   {
     "Added": "2024-03-01T00:00:00.000Z",
@@ -10943,6 +11366,38 @@
     "Updated": "2024-03-01T00:00:00.000Z",
     "Version": "1.0",
     "Year": "2024-01-01T00:00:00.000Z"
+  },
+  {
+    "Added": "2026-12-15T00:00:00.000Z",
+    "Dev": "Squad",
+    "Engine": "",
+    "Game": "Kerbal Space Program",
+    "Genre": [
+      "Simulation"
+    ],
+    "Hints": "",
+    "Id": "801",
+    "IgdbId": "3102",
+    "Pub": "The Kerbal Company",
+    "Runtime": "wine",
+    "Setup": "",
+    "Status": {
+      "StatusComment": "",
+      "StatusDate": "2026-12-15T00:00:00.000Z",
+      "StatusNumber": "1",
+      "StatusText": "launches"
+    },
+    "Store": [
+      "https://store.epicgames.com/p/kerbal-space-program"
+    ],
+    "Tags": [
+      "engineering",
+      "rockets",
+      "space"
+    ],
+    "Updated": "2026-12-15T00:00:00.000Z",
+    "Version": "",
+    "Year": "2015-01-01T00:00:00.000Z"
   },
   {
     "Added": "2026-08-20T00:00:00.000Z",
@@ -11291,6 +11746,37 @@
     "Year": "2022-01-01T00:00:00.000Z"
   },
   {
+    "Added": "2026-12-15T00:00:00.000Z",
+    "Dev": "TT Games",
+    "Engine": "",
+    "Game": "LEGO Star Wars: The Skywalker Saga",
+    "Genre": [
+      "action adventure"
+    ],
+    "Hints": "",
+    "Id": "802",
+    "IgdbId": "119305",
+    "Pub": "Warner Bros. Games",
+    "Runtime": "wine",
+    "Setup": "",
+    "Status": {
+      "StatusComment": "",
+      "StatusDate": "2026-12-15T00:00:00.000Z",
+      "StatusNumber": "1",
+      "StatusText": "launches"
+    },
+    "Store": [
+      "https://store.epicgames.com/p/lego-star-wars-the-skywalker-saga"
+    ],
+    "Tags": [
+      "humour",
+      "scifi"
+    ],
+    "Updated": "2026-12-15T00:00:00.000Z",
+    "Version": "",
+    "Year": "2022-01-01T00:00:00.000Z"
+  },
+  {
     "Added": "2023-10-09T00:00:00.000Z",
     "Dev": "Dominaxis Games",
     "Engine": "Love2D",
@@ -11322,6 +11808,40 @@
     "Updated": "2023-10-09T00:00:00.000Z",
     "Version": "1.12",
     "Year": "2020-01-01T00:00:00.000Z"
+  },
+  {
+    "Added": "2026-12-15T00:00:00.000Z",
+    "Dev": "DigiTales Interactive",
+    "Engine": "",
+    "Game": "Lacuna - A Sci-Fi Noir Adventure",
+    "Genre": [
+      "Adventure"
+    ],
+    "Hints": "",
+    "Id": "784",
+    "IgdbId": "138733",
+    "Pub": "Assemble Entertainment",
+    "Runtime": "wine",
+    "Setup": "",
+    "Status": {
+      "StatusComment": "",
+      "StatusDate": "2026-12-15T00:00:00.000Z",
+      "StatusNumber": "1",
+      "StatusText": "launches"
+    },
+    "Store": [
+      "https://www.gog.com/en/game/lacuna_a_scifi_noir_adventure"
+    ],
+    "Tags": [
+      "detective",
+      "indie",
+      "mystery",
+      "scifi",
+      "story-rich"
+    ],
+    "Updated": "2026-12-15T00:00:00.000Z",
+    "Version": "",
+    "Year": "2021-01-01T00:00:00.000Z"
   },
   {
     "Added": "2024-05-15T00:00:00.000Z",
@@ -12790,10 +13310,10 @@
     "Runtime": "wine",
     "Setup": "",
     "Status": {
-      "StatusComment": "",
-      "StatusDate": "2026-10-19T00:00:00.000Z",
-      "StatusNumber": "1",
-      "StatusText": "launches"
+      "StatusComment": "doesn't complete launch since wine 11.23 update",
+      "StatusDate": "2026-12-15T00:00:00.000Z",
+      "StatusNumber": "0",
+      "StatusText": "doesn't launch"
     },
     "Store": [
       "https://www.gog.com/en/game/middleearth_shadow_of_war"
@@ -12806,7 +13326,7 @@
       "story-rich",
       "violent"
     ],
-    "Updated": "2026-10-19T00:00:00.000Z",
+    "Updated": "2026-12-15T00:00:00.000Z",
     "Version": "",
     "Year": "2017-01-01T00:00:00.000Z"
   },
@@ -13800,6 +14320,37 @@
     "Year": "2021-01-01T00:00:00.000Z"
   },
   {
+    "Added": "2026-12-15T00:00:00.000Z",
+    "Dev": "Vlambeer",
+    "Engine": "",
+    "Game": "Nuclear Throne",
+    "Genre": [
+      "Action Roguelite"
+    ],
+    "Hints": "",
+    "Id": "803",
+    "IgdbId": "3227",
+    "Pub": "Vlambeer",
+    "Runtime": "wine",
+    "Setup": "",
+    "Status": {
+      "StatusComment": "",
+      "StatusDate": "2026-12-15T00:00:00.000Z",
+      "StatusNumber": "1",
+      "StatusText": "launches"
+    },
+    "Store": [
+      "https://store.epicgames.com/p/nuclear-throne"
+    ],
+    "Tags": [
+      "RPG",
+      "scifi"
+    ],
+    "Updated": "2026-12-15T00:00:00.000Z",
+    "Version": "",
+    "Year": "2015-01-01T00:00:00.000Z"
+  },
+  {
     "Added": "2026-04-29T00:00:00.000Z",
     "Dev": "NorthRest Games",
     "Engine": "Godot",
@@ -13964,6 +14515,39 @@
     "Year": "2017-01-01T00:00:00.000Z"
   },
   {
+    "Added": "2026-12-15T00:00:00.000Z",
+    "Dev": "Mohawk Games",
+    "Engine": "",
+    "Game": "Old World",
+    "Genre": [
+      "4X Strategy"
+    ],
+    "Hints": "",
+    "Id": "785",
+    "IgdbId": "133674",
+    "Pub": "Hooded Horse",
+    "Runtime": "wine",
+    "Setup": "",
+    "Status": {
+      "StatusComment": "",
+      "StatusDate": "2026-12-15T00:00:00.000Z",
+      "StatusNumber": "1",
+      "StatusText": "launches"
+    },
+    "Store": [
+      "https://www.gog.com/en/game/old_world"
+    ],
+    "Tags": [
+      "diplomacy",
+      "historical",
+      "strategy",
+      "turn-based"
+    ],
+    "Updated": "2026-12-15T00:00:00.000Z",
+    "Version": "",
+    "Year": "2022-01-01T00:00:00.000Z"
+  },
+  {
     "Added": "2024-10-17T00:00:00.000Z",
     "Dev": "Clan Games",
     "Engine": "Godot",
@@ -14026,6 +14610,40 @@
     "Updated": "2023-11-09T00:00:00.000Z",
     "Version": "",
     "Year": ""
+  },
+  {
+    "Added": "2026-12-15T00:00:00.000Z",
+    "Dev": "Lance, 3-50",
+    "Engine": "",
+    "Game": "Onde",
+    "Genre": [
+      "Adventure"
+    ],
+    "Hints": "",
+    "Id": "786",
+    "IgdbId": "165276",
+    "Pub": "Assemble Entertainment",
+    "Runtime": "wine",
+    "Setup": "",
+    "Status": {
+      "StatusComment": "",
+      "StatusDate": "2026-12-15T00:00:00.000Z",
+      "StatusNumber": "1",
+      "StatusText": "launches"
+    },
+    "Store": [
+      "https://www.gog.com/en/game/onde"
+    ],
+    "Tags": [
+      "arcade",
+      "atmospheric",
+      "casual",
+      "indie",
+      "puzzle"
+    ],
+    "Updated": "2026-12-15T00:00:00.000Z",
+    "Version": "",
+    "Year": "2022-01-01T00:00:00.000Z"
   },
   {
     "Added": "1970-01-01T00:00:00.000Z",
@@ -14274,6 +14892,70 @@
     "Year": "2025-01-01T00:00:00.000Z"
   },
   {
+    "Added": "2026-12-15T00:00:00.000Z",
+    "Dev": "Appeal",
+    "Engine": "",
+    "Game": "Outcast - Second Contact",
+    "Genre": [
+      "Action Adventure"
+    ],
+    "Hints": "",
+    "Id": "787",
+    "IgdbId": "23175",
+    "Pub": "Plug In Digital",
+    "Runtime": "wine",
+    "Setup": "",
+    "Status": {
+      "StatusComment": "",
+      "StatusDate": "2026-12-15T00:00:00.000Z",
+      "StatusNumber": "1",
+      "StatusText": "launches"
+    },
+    "Store": [
+      "https://www.gog.com/en/game/outcast_second_contact"
+    ],
+    "Tags": [
+      "exploration",
+      "scifi",
+      "story-rich"
+    ],
+    "Updated": "2026-12-15T00:00:00.000Z",
+    "Version": "",
+    "Year": "2017-01-01T00:00:00.000Z"
+  },
+  {
+    "Added": "2026-12-15T00:00:00.000Z",
+    "Dev": "Mobius Digital",
+    "Engine": "",
+    "Game": "Outer Wilds",
+    "Genre": [
+      "Adventure"
+    ],
+    "Hints": "",
+    "Id": "804",
+    "IgdbId": "11737",
+    "Pub": "Annapurna Interactive",
+    "Runtime": "wine",
+    "Setup": "",
+    "Status": {
+      "StatusComment": "",
+      "StatusDate": "2026-12-15T00:00:00.000Z",
+      "StatusNumber": "1",
+      "StatusText": "launches"
+    },
+    "Store": [
+      "https://store.epicgames.com/p/outerwilds"
+    ],
+    "Tags": [
+      "exploration",
+      "narration",
+      "time-loop"
+    ],
+    "Updated": "2026-12-15T00:00:00.000Z",
+    "Version": "",
+    "Year": "2019-01-01T00:00:00.000Z"
+  },
+  {
     "Added": "2026-11-22T00:00:00.000Z",
     "Dev": "Ghost Town Games, Team17 Digital Ltd",
     "Engine": "",
@@ -14360,6 +15042,39 @@
       "pixel art"
     ],
     "Updated": "2023-10-14T00:00:00.000Z",
+    "Version": "",
+    "Year": "2016-01-01T00:00:00.000Z"
+  },
+  {
+    "Added": "2026-12-15T00:00:00.000Z",
+    "Dev": "Night School Studios",
+    "Engine": "",
+    "Game": "Oxenfree",
+    "Genre": [
+      "Adventure"
+    ],
+    "Hints": "",
+    "Id": "788",
+    "IgdbId": "14587",
+    "Pub": "Night School Studios",
+    "Runtime": "wine",
+    "Setup": "",
+    "Status": {
+      "StatusComment": "",
+      "StatusDate": "2026-12-15T00:00:00.000Z",
+      "StatusNumber": "1",
+      "StatusText": "launches"
+    },
+    "Store": [
+      "https://www.gog.com/en/game/oxenfree"
+    ],
+    "Tags": [
+      "atmospheric",
+      "female protagonist",
+      "horror",
+      "story-rich"
+    ],
+    "Updated": "2026-12-15T00:00:00.000Z",
     "Version": "",
     "Year": "2016-01-01T00:00:00.000Z"
   },
@@ -14610,6 +15325,39 @@
     "Updated": "2026-11-15T00:00:00.000Z",
     "Version": "",
     "Year": "2013-01-01T00:00:00.000Z"
+  },
+  {
+    "Added": "2026-12-15T00:00:00.000Z",
+    "Dev": "Grinding Gear Games",
+    "Engine": "",
+    "Game": "Path of Exile 2",
+    "Genre": [
+      "Action RPG"
+    ],
+    "Hints": "",
+    "Id": "805",
+    "IgdbId": "125642",
+    "Pub": "Grinding Gear Games",
+    "Runtime": "wine",
+    "Setup": "",
+    "Status": {
+      "StatusComment": "",
+      "StatusDate": "2026-12-15T00:00:00.000Z",
+      "StatusNumber": "1",
+      "StatusText": "launches"
+    },
+    "Store": [
+      "https://store.epicgames.com/p/path-of-exile-2"
+    ],
+    "Tags": [
+      "dark fantasy",
+      "free-to-play",
+      "hack and slash",
+      "role-playing"
+    ],
+    "Updated": "2026-12-15T00:00:00.000Z",
+    "Version": "",
+    "Year": "2026-01-01T00:00:00.000Z"
   },
   {
     "Added": "2025-12-27T00:00:00.000Z",
@@ -14989,6 +15737,39 @@
     "Year": "2020-01-01T00:00:00.000Z"
   },
   {
+    "Added": "2026-12-15T00:00:00.000Z",
+    "Dev": "PopCap Games, The Lost Pixels",
+    "Engine": "",
+    "Game": "Plants vs. Zombies: Replanted",
+    "Genre": [
+      "Tower Defense"
+    ],
+    "Hints": "via wine-steam (in wine-extras package)",
+    "Id": "798",
+    "IgdbId": "358529",
+    "Pub": "Electronic Arts",
+    "Runtime": "wine",
+    "Setup": "",
+    "Status": {
+      "StatusComment": "",
+      "StatusDate": "2026-12-15T00:00:00.000Z",
+      "StatusNumber": "1",
+      "StatusText": "launches"
+    },
+    "Store": [
+      "https://store.steampowered.com/app/3654560/Plants_vs_Zombies_Replanted/"
+    ],
+    "Tags": [
+      "cartoony",
+      "colourful",
+      "cult",
+      "remaster"
+    ],
+    "Updated": "2026-12-15T00:00:00.000Z",
+    "Version": "",
+    "Year": "2025-01-01T00:00:00.000Z"
+  },
+  {
     "Added": "2023-10-09T00:00:00.000Z",
     "Dev": "Hero Game Co LLC",
     "Engine": "Love2D",
@@ -15282,6 +16063,38 @@
     "Updated": "1970-01-01T00:00:00.000Z",
     "Version": "",
     "Year": "2012-01-01T00:00:00.000Z"
+  },
+  {
+    "Added": "2026-12-15T00:00:00.000Z",
+    "Dev": "Introversion Software",
+    "Engine": "",
+    "Game": "Prison Architect",
+    "Genre": [
+      "Simulation"
+    ],
+    "Hints": "",
+    "Id": "790",
+    "IgdbId": "1338",
+    "Pub": "Paradox Interactive",
+    "Runtime": "wine",
+    "Setup": "",
+    "Status": {
+      "StatusComment": "audio stutters",
+      "StatusDate": "2026-12-15T00:00:00.000Z",
+      "StatusNumber": "3",
+      "StatusText": "intermediate bugs"
+    },
+    "Store": [
+      "https://www.gog.com/en/game/prison_architect"
+    ],
+    "Tags": [
+      "managerial",
+      "real-time",
+      "resource management"
+    ],
+    "Updated": "2026-12-15T00:00:00.000Z",
+    "Version": "",
+    "Year": "2015-01-01T00:00:00.000Z"
   },
   {
     "Added": "2023-01-25T00:00:00.000Z",
@@ -16075,6 +16888,39 @@
     "Year": "2018-01-01T00:00:00.000Z"
   },
   {
+    "Added": "2026-12-15T00:00:00.000Z",
+    "Dev": "Eidos-Montreal, Crystal Dynamics, Nixxes",
+    "Engine": "",
+    "Game": "Rise of the Tomb Raider: 20 Year Celebration",
+    "Genre": [
+      "Action Adventure"
+    ],
+    "Hints": "",
+    "Id": "791",
+    "IgdbId": "23331",
+    "Pub": "Crystal Dynamics",
+    "Runtime": "wine",
+    "Setup": "",
+    "Status": {
+      "StatusComment": "",
+      "StatusDate": "2026-12-15T00:00:00.000Z",
+      "StatusNumber": "1",
+      "StatusText": "launches"
+    },
+    "Store": [
+      "https://www.gog.com/en/game/rise_of_the_tomb_raider_20_year_celebration"
+    ],
+    "Tags": [
+      "atmospheric",
+      "exploration",
+      "female protagonist",
+      "survival"
+    ],
+    "Updated": "2026-12-15T00:00:00.000Z",
+    "Version": "",
+    "Year": "2016-01-01T00:00:00.000Z"
+  },
+  {
     "Added": "2023-01-01T00:00:00.000Z",
     "Dev": "Raymond Doerr",
     "Engine": "LWJGL2",
@@ -16169,6 +17015,39 @@
     "Updated": "2026-09-30T00:00:00.000Z",
     "Version": "0.2.0.0",
     "Year": ""
+  },
+  {
+    "Added": "2026-12-15T00:00:00.000Z",
+    "Dev": "Moral Anxiety Studio",
+    "Engine": "",
+    "Game": "Roadwarden",
+    "Genre": [
+      "RPG"
+    ],
+    "Hints": "",
+    "Id": "792",
+    "IgdbId": "118875",
+    "Pub": "Assemble Entertainment",
+    "Runtime": "wine",
+    "Setup": "",
+    "Status": {
+      "StatusComment": "",
+      "StatusDate": "2026-12-15T00:00:00.000Z",
+      "StatusNumber": "1",
+      "StatusText": "launches"
+    },
+    "Store": [
+      "https://www.gog.com/en/game/roadwarden"
+    ],
+    "Tags": [
+      "adventure",
+      "atmospheric",
+      "fantasy",
+      "story-rich"
+    ],
+    "Updated": "2026-12-15T00:00:00.000Z",
+    "Version": "",
+    "Year": "2022-01-01T00:00:00.000Z"
   },
   {
     "Added": "2023-08-07T00:00:00.000Z",
@@ -16791,6 +17670,38 @@
     "Year": "2024-01-01T00:00:00.000Z"
   },
   {
+    "Added": "2026-12-15T00:00:00.000Z",
+    "Dev": "Deep Silver Volition",
+    "Engine": "",
+    "Game": "Saints Row IV: Re-Elected",
+    "Genre": [
+      "Action"
+    ],
+    "Hints": "defaults to German language (wine port bug)",
+    "Id": "793",
+    "IgdbId": "7707",
+    "Pub": "Deep Silver",
+    "Runtime": "wine",
+    "Setup": "",
+    "Status": {
+      "StatusComment": "",
+      "StatusDate": "2026-12-15T00:00:00.000Z",
+      "StatusNumber": "1",
+      "StatusText": "launches"
+    },
+    "Store": [
+      "https://www.gog.com/en/game/saints_row_iv_reelected"
+    ],
+    "Tags": [
+      "humour",
+      "open-world",
+      "third-person"
+    ],
+    "Updated": "2026-12-15T00:00:00.000Z",
+    "Version": "",
+    "Year": "2013-01-01T00:00:00.000Z"
+  },
+  {
     "Added": "1970-01-01T00:00:00.000Z",
     "Dev": "Ska Studios",
     "Engine": "FNA",
@@ -16851,6 +17762,36 @@
     "Updated": "1970-01-01T00:00:00.000Z",
     "Version": "",
     "Year": "1993-01-01T00:00:00.000Z"
+  },
+  {
+    "Added": "2026-12-15T00:00:00.000Z",
+    "Dev": "Flying Oak Games",
+    "Engine": "",
+    "Game": "ScourgeBringer",
+    "Genre": [
+      "Action"
+    ],
+    "Hints": "",
+    "Id": "806",
+    "IgdbId": "115899",
+    "Pub": "Dear Villagers",
+    "Runtime": "wine",
+    "Setup": "",
+    "Status": {
+      "StatusComment": "",
+      "StatusDate": "2026-12-15T00:00:00.000Z",
+      "StatusNumber": "1",
+      "StatusText": "launches"
+    },
+    "Store": [
+      "https://store.epicgames.com/p/scourgebringer"
+    ],
+    "Tags": [
+      "indie"
+    ],
+    "Updated": "2026-12-15T00:00:00.000Z",
+    "Version": "",
+    "Year": "2020-01-01T00:00:00.000Z"
   },
   {
     "Added": "2026-05-25T00:00:00.000Z",
@@ -19041,6 +19982,39 @@
     "Year": ""
   },
   {
+    "Added": "2026-12-15T00:00:00.000Z",
+    "Dev": "Cyanide Studio",
+    "Engine": "",
+    "Game": "Styx: Shards of Darkness",
+    "Genre": [
+      "Stealth"
+    ],
+    "Hints": "",
+    "Id": "794",
+    "IgdbId": "13554",
+    "Pub": "Nacon",
+    "Runtime": "wine",
+    "Setup": "",
+    "Status": {
+      "StatusComment": "",
+      "StatusDate": "2026-12-15T00:00:00.000Z",
+      "StatusNumber": "1",
+      "StatusText": "launches"
+    },
+    "Store": [
+      "https://www.gog.com/en/game/styx_shards_of_darkness"
+    ],
+    "Tags": [
+      "action",
+      "adventure",
+      "fantasy",
+      "third-person"
+    ],
+    "Updated": "2026-12-15T00:00:00.000Z",
+    "Version": "",
+    "Year": "2017-01-01T00:00:00.000Z"
+  },
+  {
     "Added": "2026-11-30T00:00:00.000Z",
     "Dev": "Uppercut Games Pty Ltd",
     "Engine": "",
@@ -19377,6 +20351,39 @@
     "Year": "2012-01-01T00:00:00.000Z"
   },
   {
+    "Added": "2026-12-15T00:00:00.000Z",
+    "Dev": "Sluggerfly, Team Meat",
+    "Engine": "",
+    "Game": "Super Meat Boy 3D",
+    "Genre": [
+      "Platformer"
+    ],
+    "Hints": "",
+    "Id": "795",
+    "IgdbId": "348175",
+    "Pub": "Headup",
+    "Runtime": "wine",
+    "Setup": "",
+    "Status": {
+      "StatusComment": "",
+      "StatusDate": "2026-12-15T00:00:00.000Z",
+      "StatusNumber": "1",
+      "StatusText": "launches"
+    },
+    "Store": [
+      "https://www.gog.com/en/game/super_meat_boy_3d"
+    ],
+    "Tags": [
+      "action",
+      "funny",
+      "indie",
+      "violent"
+    ],
+    "Updated": "2026-12-15T00:00:00.000Z",
+    "Version": "",
+    "Year": "2026-01-01T00:00:00.000Z"
+  },
+  {
     "Added": "2026-10-14T00:00:00.000Z",
     "Dev": "Team Meat",
     "Engine": "",
@@ -19638,11 +20645,11 @@
     "Genre": [
       "Immersive Sim"
     ],
-    "Hints": "only works with the Classic Edition; Enhanced Edition is not supported",
+    "Hints": "shockolate only works with the Classic Edition; use wine for enhanced edition",
     "Id": "374",
     "IgdbId": "23",
     "Pub": "Origin Systems",
-    "Runtime": "shockolate",
+    "Runtime": "shockolate / wine",
     "Setup": "",
     "Status": {
       "StatusComment": "",
@@ -19654,7 +20661,7 @@
       "https://www.gog.com/game/system_shock_enhanced_edition"
     ],
     "Tags": [],
-    "Updated": "2023-05-07T00:00:00.000Z",
+    "Updated": "2026-12-15T00:00:00.000Z",
     "Version": "",
     "Year": "1994-01-01T00:00:00.000Z"
   },
@@ -20798,6 +21805,43 @@
     "Year": "2019-01-01T00:00:00.000Z"
   },
   {
+    "Added": "2026-12-15T00:00:00.000Z",
+    "Dev": "Modern Storyteller",
+    "Engine": "",
+    "Game": "The Forgotten City",
+    "Genre": [
+      "Adventure"
+    ],
+    "Hints": "",
+    "Id": "780",
+    "IgdbId": "103320",
+    "Pub": "Dear Villagers",
+    "Runtime": "wine",
+    "Setup": "",
+    "Status": {
+      "StatusComment": "",
+      "StatusDate": "2026-12-15T00:00:00.000Z",
+      "StatusNumber": "1",
+      "StatusText": "launches"
+    },
+    "Store": [
+      "https://www.gog.com/en/game/the_forgotten_city"
+    ],
+    "Tags": [
+      "RPG",
+      "exploration",
+      "first-person",
+      "indie",
+      "investigation",
+      "mystery",
+      "philosophical",
+      "time-loop"
+    ],
+    "Updated": "2026-12-15T00:00:00.000Z",
+    "Version": "",
+    "Year": "2021-01-01T00:00:00.000Z"
+  },
+  {
     "Added": "2025-01-04T00:00:00.000Z",
     "Dev": "carrotcake",
     "Engine": "Godot",
@@ -21368,10 +22412,10 @@
     "Runtime": "wine",
     "Setup": "",
     "Status": {
-      "StatusComment": "",
-      "StatusDate": "2026-10-16T00:00:00.000Z",
-      "StatusNumber": "1",
-      "StatusText": "launches"
+      "StatusComment": "broke with wine 11.23 update",
+      "StatusDate": "2026-12-15T00:00:00.000Z",
+      "StatusNumber": "0",
+      "StatusText": "doesn't launch"
     },
     "Store": [
       "https://www.gog.com/en/game/the_witcher_3_wild_hunt_game_of_the_year_edition",
@@ -21386,7 +22430,7 @@
       "fantasy",
       "story-rich"
     ],
-    "Updated": "2026-10-16T00:00:00.000Z",
+    "Updated": "2026-12-15T00:00:00.000Z",
     "Version": "",
     "Year": "2026-01-01T00:00:00.000Z"
   },
@@ -21579,6 +22623,40 @@
     "Updated": "2024-12-25T00:00:00.000Z",
     "Version": "",
     "Year": "2017-01-01T00:00:00.000Z"
+  },
+  {
+    "Added": "2026-12-15T00:00:00.000Z",
+    "Dev": "CD PROJECT RED",
+    "Engine": "",
+    "Game": "Thronebreaker: The Witcher Tales",
+    "Genre": [
+      "RPG"
+    ],
+    "Hints": "",
+    "Id": "796",
+    "IgdbId": "107300",
+    "Pub": "CD PROJECT RED",
+    "Runtime": "wine",
+    "Setup": "",
+    "Status": {
+      "StatusComment": "",
+      "StatusDate": "2026-12-15T00:00:00.000Z",
+      "StatusNumber": "1",
+      "StatusText": "launches"
+    },
+    "Store": [
+      "https://www.gog.com/en/game/thronebreaker_the_witcher_tales"
+    ],
+    "Tags": [
+      "card-game",
+      "decisions matter",
+      "fantasy",
+      "story-rich",
+      "strategy"
+    ],
+    "Updated": "2026-12-15T00:00:00.000Z",
+    "Version": "",
+    "Year": "2018-01-01T00:00:00.000Z"
   },
   {
     "Added": "1970-01-01T00:00:00.000Z",
@@ -22832,6 +23910,40 @@
     "Year": "2022-01-01T00:00:00.000Z"
   },
   {
+    "Added": "2026-12-15T00:00:00.000Z",
+    "Dev": "DON'T NOD",
+    "Engine": "",
+    "Game": "Vampyr",
+    "Genre": [
+      "Action Adventure"
+    ],
+    "Hints": "",
+    "Id": "797",
+    "IgdbId": "8729",
+    "Pub": "Focus Entertainment",
+    "Runtime": "wine",
+    "Setup": "",
+    "Status": {
+      "StatusComment": "",
+      "StatusDate": "2026-12-15T00:00:00.000Z",
+      "StatusNumber": "1",
+      "StatusText": "launches"
+    },
+    "Store": [
+      "https://www.gog.com/en/game/vampyr"
+    ],
+    "Tags": [
+      "atmospheric",
+      "dark",
+      "horror",
+      "role-playing",
+      "vampires"
+    ],
+    "Updated": "2026-12-15T00:00:00.000Z",
+    "Version": "",
+    "Year": "2018-01-01T00:00:00.000Z"
+  },
+  {
     "Added": "2024-07-14T00:00:00.000Z",
     "Dev": "SoMoGa Inc., SIMS Co. Ltd.",
     "Engine": "FNA",
@@ -23217,6 +24329,38 @@
     "Updated": "2026-10-18T00:00:00.000Z",
     "Version": "",
     "Year": "2023-01-01T00:00:00.000Z"
+  },
+  {
+    "Added": "2026-12-15T00:00:00.000Z",
+    "Dev": "Total Mayhem Games",
+    "Engine": "",
+    "Game": "We Were Here Together",
+    "Genre": [
+      "Puzzle Game"
+    ],
+    "Hints": "",
+    "Id": "807",
+    "IgdbId": "109535",
+    "Pub": "Total Mayhem Games",
+    "Runtime": "wine",
+    "Setup": "",
+    "Status": {
+      "StatusComment": "",
+      "StatusDate": "2026-12-15T00:00:00.000Z",
+      "StatusNumber": "1",
+      "StatusText": "launches"
+    },
+    "Store": [
+      "https://store.epicgames.com/p/we-were-here-together-6a6d66"
+    ],
+    "Tags": [
+      "adventure",
+      "co-op",
+      "indie"
+    ],
+    "Updated": "2026-12-15T00:00:00.000Z",
+    "Version": "",
+    "Year": "2019-01-01T00:00:00.000Z"
   },
   {
     "Added": "1970-01-01T00:00:00.000Z",

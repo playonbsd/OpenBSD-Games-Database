@@ -132,6 +132,25 @@
   <td></td>
 </tr>
 <tr>
+  <td>793</td>
+  <td>Saints Row IV: Re-Elected</td>
+  <td></td>
+  <td>StatusDate: 2026-12-15T00:00:00.000Z, StatusNumber: 1, StatusText: launches</td>
+  <td>https://www.gog.com/en/game/saints_row_iv_reelected</td>
+  <td>defaults to German language (wine port bug)</td>
+  <td>Action</td>
+  <td>humour, open-world, third-person</td>
+  <td>Deep Silver Volition</td>
+  <td>Deep Silver</td>
+  <td></td>
+  <td></td>
+  <td>wine</td>
+  <td>2013-01-01T00:00:00.000Z</td>
+  <td>2026-12-15T00:00:00.000Z</td>
+  <td>2026-12-15T00:00:00.000Z</td>
+  <td>7707</td>
+</tr>
+<tr>
   <td>319</td>
   <td>Salt and Sanctuary</td>
   <td>1.0.1.1</td>
@@ -168,6 +187,25 @@
   <td>1970-01-01T00:00:00.000Z</td>
   <td>1970-01-01T00:00:00.000Z</td>
   <td>202</td>
+</tr>
+<tr>
+  <td>806</td>
+  <td>ScourgeBringer</td>
+  <td></td>
+  <td>StatusDate: 2026-12-15T00:00:00.000Z, StatusNumber: 1, StatusText: launches</td>
+  <td>https://store.epicgames.com/p/scourgebringer</td>
+  <td></td>
+  <td>Action</td>
+  <td>indie</td>
+  <td>Flying Oak Games</td>
+  <td>Dear Villagers</td>
+  <td></td>
+  <td></td>
+  <td>wine</td>
+  <td>2020-01-01T00:00:00.000Z</td>
+  <td>2026-12-15T00:00:00.000Z</td>
+  <td>2026-12-15T00:00:00.000Z</td>
+  <td>115899</td>
 </tr>
 <tr>
   <td>576</td>
@@ -1481,6 +1519,25 @@
   <td>159919</td>
 </tr>
 <tr>
+  <td>794</td>
+  <td>Styx: Shards of Darkness</td>
+  <td></td>
+  <td>StatusDate: 2026-12-15T00:00:00.000Z, StatusNumber: 1, StatusText: launches</td>
+  <td>https://www.gog.com/en/game/styx_shards_of_darkness</td>
+  <td></td>
+  <td>Stealth</td>
+  <td>action, adventure, fantasy, third-person</td>
+  <td>Cyanide Studio</td>
+  <td>Nacon</td>
+  <td></td>
+  <td></td>
+  <td>wine</td>
+  <td>2017-01-01T00:00:00.000Z</td>
+  <td>2026-12-15T00:00:00.000Z</td>
+  <td>2026-12-15T00:00:00.000Z</td>
+  <td>13554</td>
+</tr>
+<tr>
   <td>770</td>
   <td>Submerged: Hidden Depths</td>
   <td>2022-01-01T00:00:00.000Z</td>
@@ -1690,6 +1747,25 @@
   <td>3251</td>
 </tr>
 <tr>
+  <td>795</td>
+  <td>Super Meat Boy 3D</td>
+  <td></td>
+  <td>StatusDate: 2026-12-15T00:00:00.000Z, StatusNumber: 1, StatusText: launches</td>
+  <td>https://www.gog.com/en/game/super_meat_boy_3d</td>
+  <td></td>
+  <td>Platformer</td>
+  <td>action, funny, indie, violent</td>
+  <td>Sluggerfly, Team Meat</td>
+  <td>Headup</td>
+  <td></td>
+  <td></td>
+  <td>wine</td>
+  <td>2026-01-01T00:00:00.000Z</td>
+  <td>2026-12-15T00:00:00.000Z</td>
+  <td>2026-12-15T00:00:00.000Z</td>
+  <td>348175</td>
+</tr>
+<tr>
   <td>663</td>
   <td>Super Meat Boy Forever</td>
   <td></td>
@@ -1847,16 +1923,16 @@
   <td></td>
   <td>StatusDate: 2021-01-12T00:00:00.000Z, StatusNumber: 4, StatusText: minor bugs</td>
   <td>https://www.gog.com/game/system_shock_enhanced_edition</td>
-  <td>only works with the Classic Edition; Enhanced Edition is not supported</td>
+  <td>shockolate only works with the Classic Edition; use wine for enhanced edition</td>
   <td>Immersive Sim</td>
   <td></td>
   <td>Looking Glass Technologies</td>
   <td>Origin Systems</td>
   <td>System Shock engine</td>
   <td></td>
-  <td>shockolate</td>
+  <td>shockolate / wine</td>
   <td>1994-01-01T00:00:00.000Z</td>
-  <td>2023-05-07T00:00:00.000Z</td>
+  <td>2026-12-15T00:00:00.000Z</td>
   <td>1970-01-01T00:00:00.000Z</td>
   <td>23</td>
 </tr>

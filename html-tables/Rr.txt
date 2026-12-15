@@ -303,6 +303,25 @@
   <td>9789</td>
 </tr>
 <tr>
+  <td>791</td>
+  <td>Rise of the Tomb Raider: 20 Year Celebration</td>
+  <td></td>
+  <td>StatusDate: 2026-12-15T00:00:00.000Z, StatusNumber: 1, StatusText: launches</td>
+  <td>https://www.gog.com/en/game/rise_of_the_tomb_raider_20_year_celebration</td>
+  <td></td>
+  <td>Action Adventure</td>
+  <td>atmospheric, exploration, female protagonist, survival</td>
+  <td>Eidos-Montreal, Crystal Dynamics, Nixxes</td>
+  <td>Crystal Dynamics</td>
+  <td></td>
+  <td></td>
+  <td>wine</td>
+  <td>2016-01-01T00:00:00.000Z</td>
+  <td>2026-12-15T00:00:00.000Z</td>
+  <td>2026-12-15T00:00:00.000Z</td>
+  <td>23331</td>
+</tr>
+<tr>
   <td>295</td>
   <td>Rise to Ruins</td>
   <td>Update 1b</td>
@@ -358,6 +377,25 @@
   <td>2026-09-30T00:00:00.000Z</td>
   <td>2026-04-17T00:00:00.000Z</td>
   <td>217304</td>
+</tr>
+<tr>
+  <td>792</td>
+  <td>Roadwarden</td>
+  <td></td>
+  <td>StatusDate: 2026-12-15T00:00:00.000Z, StatusNumber: 1, StatusText: launches</td>
+  <td>https://www.gog.com/en/game/roadwarden</td>
+  <td></td>
+  <td>RPG</td>
+  <td>adventure, atmospheric, fantasy, story-rich</td>
+  <td>Moral Anxiety Studio</td>
+  <td>Assemble Entertainment</td>
+  <td></td>
+  <td></td>
+  <td>wine</td>
+  <td>2022-01-01T00:00:00.000Z</td>
+  <td>2026-12-15T00:00:00.000Z</td>
+  <td>2026-12-15T00:00:00.000Z</td>
+  <td>118875</td>
 </tr>
 <tr>
   <td>297</td>

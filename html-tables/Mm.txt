@@ -420,7 +420,7 @@
   <td>688</td>
   <td>Middle-earth: Shadow of War</td>
   <td></td>
-  <td>StatusDate: 2026-10-19T00:00:00.000Z, StatusNumber: 1, StatusText: launches</td>
+  <td>StatusComment: doesn't complete launch since wine 11.23 update, StatusDate: 2026-12-15T00:00:00.000Z, StatusText: doesn't launch</td>
   <td>https://www.gog.com/en/game/middleearth_shadow_of_war</td>
   <td>needs file mfc140u.dll in directory x64/; get it from vc_redist.x64.exe or via winetricks</td>
   <td>Action Adventure</td>
@@ -431,7 +431,7 @@
   <td></td>
   <td>wine</td>
   <td>2017-01-01T00:00:00.000Z</td>
-  <td>2026-10-19T00:00:00.000Z</td>
+  <td>2026-12-15T00:00:00.000Z</td>
   <td>2026-10-19T00:00:00.000Z</td>
   <td>27421</td>
 </tr>

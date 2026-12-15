@@ -683,6 +683,25 @@
   <td>102875</td>
 </tr>
 <tr>
+  <td>780</td>
+  <td>The Forgotten City</td>
+  <td></td>
+  <td>StatusDate: 2026-12-15T00:00:00.000Z, StatusNumber: 1, StatusText: launches</td>
+  <td>https://www.gog.com/en/game/the_forgotten_city</td>
+  <td></td>
+  <td>Adventure</td>
+  <td>RPG, exploration, first-person, indie, investigation, mystery, philosophical, time-loop</td>
+  <td>Modern Storyteller</td>
+  <td>Dear Villagers</td>
+  <td></td>
+  <td></td>
+  <td>wine</td>
+  <td>2021-01-01T00:00:00.000Z</td>
+  <td>2026-12-15T00:00:00.000Z</td>
+  <td>2026-12-15T00:00:00.000Z</td>
+  <td>103320</td>
+</tr>
+<tr>
   <td>520</td>
   <td>The Garden Path</td>
   <td>1.0.0.14</td>
@@ -1028,7 +1047,7 @@
   <td>674</td>
   <td>The Witcher 3: Wild Hunt - Remastered</td>
   <td></td>
-  <td>StatusDate: 2026-10-16T00:00:00.000Z, StatusNumber: 1, StatusText: launches</td>
+  <td>StatusComment: broke with wine 11.23 update, StatusDate: 2026-12-15T00:00:00.000Z, StatusText: doesn't launch</td>
   <td>https://www.gog.com/en/game/the_witcher_3_wild_hunt_game_of_the_year_edition, https://store.steampowered.com/app/292030/The_Witcher_3_Wild_Hunt__Remastered/, https://store.epicgames.com/p/the-witcher-3-wild-hunt, https://www.humblebundle.com/store/the-witcher-3-wild-hunt</td>
   <td>D3D12 - use VKD3D-proton; cd bin/x64_dx12 && wine witcher3.exe</td>
   <td>RPG</td>
@@ -1039,7 +1058,7 @@
   <td></td>
   <td>wine</td>
   <td>2026-01-01T00:00:00.000Z</td>
-  <td>2026-10-16T00:00:00.000Z</td>
+  <td>2026-12-15T00:00:00.000Z</td>
   <td>2026-10-16T00:00:00.000Z</td>
   <td>415005</td>
 </tr>
@@ -1156,6 +1175,25 @@
   <td>2024-12-25T00:00:00.000Z</td>
   <td>2024-12-25T00:00:00.000Z</td>
   <td>10232</td>
+</tr>
+<tr>
+  <td>796</td>
+  <td>Thronebreaker: The Witcher Tales</td>
+  <td></td>
+  <td>StatusDate: 2026-12-15T00:00:00.000Z, StatusNumber: 1, StatusText: launches</td>
+  <td>https://www.gog.com/en/game/thronebreaker_the_witcher_tales</td>
+  <td></td>
+  <td>RPG</td>
+  <td>card-game, decisions matter, fantasy, story-rich, strategy</td>
+  <td>CD PROJECT RED</td>
+  <td>CD PROJECT RED</td>
+  <td></td>
+  <td></td>
+  <td>wine</td>
+  <td>2018-01-01T00:00:00.000Z</td>
+  <td>2026-12-15T00:00:00.000Z</td>
+  <td>2026-12-15T00:00:00.000Z</td>
+  <td>107300</td>
 </tr>
 <tr>
   <td>385</td>

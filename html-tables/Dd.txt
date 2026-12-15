@@ -208,6 +208,25 @@
   <td>20048</td>
 </tr>
 <tr>
+  <td>777</td>
+  <td>Darksiders III</td>
+  <td></td>
+  <td>StatusDate: 2026-12-15T00:00:00.000Z, StatusNumber: 1, StatusText: launches</td>
+  <td>https://www.gog.com/en/game/darksiders_iii</td>
+  <td></td>
+  <td>Action Adventure</td>
+  <td>atmospheric, fantasy, story-rich</td>
+  <td>Gunfire Games</td>
+  <td>THQ Nordic GmbH</td>
+  <td></td>
+  <td></td>
+  <td>wine</td>
+  <td>2018-01-01T00:00:00.000Z</td>
+  <td>2026-12-15T00:00:00.000Z</td>
+  <td>2026-12-15T00:00:00.000Z</td>
+  <td>28380</td>
+</tr>
+<tr>
   <td>427</td>
   <td>Dashpong</td>
   <td>1.4.2</td>
@@ -358,6 +377,25 @@
   <td>2026-10-15T00:00:00.000Z</td>
   <td>2026-10-15T00:00:00.000Z</td>
   <td>19564</td>
+</tr>
+<tr>
+  <td>778</td>
+  <td>Deep Sky Derelicts</td>
+  <td></td>
+  <td>StatusDate: 2026-12-15T00:00:00.000Z, StatusNumber: 1, StatusText: launches</td>
+  <td>https://www.gog.com/en/game/deep_sky_derelicts</td>
+  <td></td>
+  <td>Tactical RPG</td>
+  <td>indie, scifi</td>
+  <td>Snowhound Games</td>
+  <td>Fulqrum Publishing</td>
+  <td></td>
+  <td></td>
+  <td>wine</td>
+  <td>2018-01-01T00:00:00.000Z</td>
+  <td>2026-12-15T00:00:00.000Z</td>
+  <td>2026-12-15T00:00:00.000Z</td>
+  <td>54793</td>
 </tr>
 <tr>
   <td>92</td>
@@ -985,6 +1023,25 @@
   <td>2023-05-07T00:00:00.000Z</td>
   <td>2023-03-05T00:00:00.000Z</td>
   <td>197158</td>
+</tr>
+<tr>
+  <td>779</td>
+  <td>Driftland: The Magic Revival</td>
+  <td></td>
+  <td>StatusDate: 2026-12-15T00:00:00.000Z, StatusNumber: 1, StatusText: launches</td>
+  <td>https://www.gog.com/en/game/driftland_the_magic_revival</td>
+  <td>launches in Russian/Cyrillic by default (wine port bug)</td>
+  <td>RTS</td>
+  <td>fantasy, management, strategy</td>
+  <td>Star Drifters</td>
+  <td>Star Drifters</td>
+  <td></td>
+  <td></td>
+  <td>wine</td>
+  <td>2019-01-01T00:00:00.000Z</td>
+  <td>2026-12-15T00:00:00.000Z</td>
+  <td>2026-12-15T00:00:00.000Z</td>
+  <td>69455</td>
 </tr>
 <tr>
   <td>554</td>

@@ -94,6 +94,25 @@
   <td>21604</td>
 </tr>
 <tr>
+  <td>785</td>
+  <td>Old World</td>
+  <td></td>
+  <td>StatusDate: 2026-12-15T00:00:00.000Z, StatusNumber: 1, StatusText: launches</td>
+  <td>https://www.gog.com/en/game/old_world</td>
+  <td></td>
+  <td>4X Strategy</td>
+  <td>diplomacy, historical, strategy, turn-based</td>
+  <td>Mohawk Games</td>
+  <td>Hooded Horse</td>
+  <td></td>
+  <td></td>
+  <td>wine</td>
+  <td>2022-01-01T00:00:00.000Z</td>
+  <td>2026-12-15T00:00:00.000Z</td>
+  <td>2026-12-15T00:00:00.000Z</td>
+  <td>133674</td>
+</tr>
+<tr>
   <td>508</td>
   <td>Omega Warp</td>
   <td>1.01</td>
@@ -130,6 +149,25 @@
   <td>2023-11-09T00:00:00.000Z</td>
   <td>2023-11-09T00:00:00.000Z</td>
   <td>245909</td>
+</tr>
+<tr>
+  <td>786</td>
+  <td>Onde</td>
+  <td></td>
+  <td>StatusDate: 2026-12-15T00:00:00.000Z, StatusNumber: 1, StatusText: launches</td>
+  <td>https://www.gog.com/en/game/onde</td>
+  <td></td>
+  <td>Adventure</td>
+  <td>arcade, atmospheric, casual, indie, puzzle</td>
+  <td>Lance, 3-50</td>
+  <td>Assemble Entertainment</td>
+  <td></td>
+  <td></td>
+  <td>wine</td>
+  <td>2022-01-01T00:00:00.000Z</td>
+  <td>2026-12-15T00:00:00.000Z</td>
+  <td>2026-12-15T00:00:00.000Z</td>
+  <td>165276</td>
 </tr>
 <tr>
   <td>259</td>
@@ -284,6 +322,44 @@
   <td>312565</td>
 </tr>
 <tr>
+  <td>787</td>
+  <td>Outcast - Second Contact</td>
+  <td></td>
+  <td>StatusDate: 2026-12-15T00:00:00.000Z, StatusNumber: 1, StatusText: launches</td>
+  <td>https://www.gog.com/en/game/outcast_second_contact</td>
+  <td></td>
+  <td>Action Adventure</td>
+  <td>exploration, scifi, story-rich</td>
+  <td>Appeal</td>
+  <td>Plug In Digital</td>
+  <td></td>
+  <td></td>
+  <td>wine</td>
+  <td>2017-01-01T00:00:00.000Z</td>
+  <td>2026-12-15T00:00:00.000Z</td>
+  <td>2026-12-15T00:00:00.000Z</td>
+  <td>23175</td>
+</tr>
+<tr>
+  <td>804</td>
+  <td>Outer Wilds</td>
+  <td></td>
+  <td>StatusDate: 2026-12-15T00:00:00.000Z, StatusNumber: 1, StatusText: launches</td>
+  <td>https://store.epicgames.com/p/outerwilds</td>
+  <td></td>
+  <td>Adventure</td>
+  <td>exploration, narration, time-loop</td>
+  <td>Mobius Digital</td>
+  <td>Annapurna Interactive</td>
+  <td></td>
+  <td></td>
+  <td>wine</td>
+  <td>2019-01-01T00:00:00.000Z</td>
+  <td>2026-12-15T00:00:00.000Z</td>
+  <td>2026-12-15T00:00:00.000Z</td>
+  <td>11737</td>
+</tr>
+<tr>
   <td>752</td>
   <td>Overcooked! 2</td>
   <td></td>
@@ -339,4 +415,23 @@
   <td>2023-10-14T00:00:00.000Z</td>
   <td>1970-01-01T00:00:00.000Z</td>
   <td>12597</td>
+</tr>
+<tr>
+  <td>788</td>
+  <td>Oxenfree</td>
+  <td></td>
+  <td>StatusDate: 2026-12-15T00:00:00.000Z, StatusNumber: 1, StatusText: launches</td>
+  <td>https://www.gog.com/en/game/oxenfree</td>
+  <td></td>
+  <td>Adventure</td>
+  <td>atmospheric, female protagonist, horror, story-rich</td>
+  <td>Night School Studios</td>
+  <td>Night School Studios</td>
+  <td></td>
+  <td></td>
+  <td>wine</td>
+  <td>2016-01-01T00:00:00.000Z</td>
+  <td>2026-12-15T00:00:00.000Z</td>
+  <td>2026-12-15T00:00:00.000Z</td>
+  <td>14587</td>
 </tr>

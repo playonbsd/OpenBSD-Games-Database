@@ -42,7 +42,7 @@
   <td></td>
   <td>StatusDate: 2021-10-13T00:00:00.000Z, StatusNumber: 1, StatusText: launches</td>
   <td>https://www.gog.com/game/kathy_rain, https://store.steampowered.com/app/370910</td>
-  <td>Director's Cut version not supported - it uses different, unsupported engine which shall not be named</td>
+  <td>see separate entry for the Director's Cut version which uses a different engine</td>
   <td>Adventure</td>
   <td></td>
   <td>Clifftop Games</td>
@@ -54,6 +54,25 @@
   <td>2023-05-07T00:00:00.000Z</td>
   <td>1970-01-01T00:00:00.000Z</td>
   <td>18997</td>
+</tr>
+<tr>
+  <td>783</td>
+  <td>Kathy Rain: Director's Cut</td>
+  <td></td>
+  <td>StatusDate: 2026-12-15T00:00:00.000Z, StatusNumber: 1, StatusText: launches</td>
+  <td>https://www.gog.com/en/game/kathy_rain_directors_cut</td>
+  <td></td>
+  <td>Point-and-Click Adventure</td>
+  <td>atmospheric, female protagonist, indie, puzzle, story-rich</td>
+  <td>Clifftop Games</td>
+  <td>Raw Fury</td>
+  <td></td>
+  <td></td>
+  <td>wine</td>
+  <td>2021-01-01T00:00:00.000Z</td>
+  <td>2026-12-15T00:00:00.000Z</td>
+  <td>2026-12-15T00:00:00.000Z</td>
+  <td>142770</td>
 </tr>
 <tr>
   <td>205</td>
@@ -73,6 +92,25 @@
   <td>2024-03-01T00:00:00.000Z</td>
   <td>2024-03-01T00:00:00.000Z</td>
   <td>17968</td>
+</tr>
+<tr>
+  <td>801</td>
+  <td>Kerbal Space Program</td>
+  <td></td>
+  <td>StatusDate: 2026-12-15T00:00:00.000Z, StatusNumber: 1, StatusText: launches</td>
+  <td>https://store.epicgames.com/p/kerbal-space-program</td>
+  <td></td>
+  <td>Simulation</td>
+  <td>engineering, rockets, space</td>
+  <td>Squad</td>
+  <td>The Kerbal Company</td>
+  <td></td>
+  <td></td>
+  <td>wine</td>
+  <td>2015-01-01T00:00:00.000Z</td>
+  <td>2026-12-15T00:00:00.000Z</td>
+  <td>2026-12-15T00:00:00.000Z</td>
+  <td>3102</td>
 </tr>
 <tr>
   <td>609</td>

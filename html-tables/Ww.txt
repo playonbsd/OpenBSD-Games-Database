@@ -56,6 +56,25 @@
   <td>203259</td>
 </tr>
 <tr>
+  <td>807</td>
+  <td>We Were Here Together</td>
+  <td></td>
+  <td>StatusDate: 2026-12-15T00:00:00.000Z, StatusNumber: 1, StatusText: launches</td>
+  <td>https://store.epicgames.com/p/we-were-here-together-6a6d66</td>
+  <td></td>
+  <td>Puzzle Game</td>
+  <td>adventure, co-op, indie</td>
+  <td>Total Mayhem Games</td>
+  <td>Total Mayhem Games</td>
+  <td></td>
+  <td></td>
+  <td>wine</td>
+  <td>2019-01-01T00:00:00.000Z</td>
+  <td>2026-12-15T00:00:00.000Z</td>
+  <td>2026-12-15T00:00:00.000Z</td>
+  <td>109535</td>
+</tr>
+<tr>
   <td>410</td>
   <td>Weapon of Choice</td>
   <td></td>

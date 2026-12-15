@@ -506,18 +506,18 @@ Game	Barony
 Id	29
 Engine
 Setup
-Runtime	barony
+Runtime	wine
 Store	https://www.gog.com/game/barony_cursed_edition https://www.humblebundle.com/store/barony https://store.steampowered.com/app/371970
-Hints
+Hints	previous native port 'barony' isn't maintainable, but runs in wine
 Genre	Dungeon Crawler
 Tags	indie, first-person, open-source
 Year	2015
 Dev	Turning Wheel LLC
 Pub
 Version
-Status
+Status	1 (2026-12-15)
 Added	1970-01-01
-Updated	1970-01-01
+Updated	2026-12-15
 IgdbId	35189
 
 Game	Beholder's Lair
@@ -3658,7 +3658,7 @@ Engine	Adventure Game Studio
 Setup
 Runtime	scummvm
 Store	https://www.gog.com/game/kathy_rain https://store.steampowered.com/app/370910
-Hints	Director's Cut version not supported - it uses different, unsupported engine which shall not be named
+Hints	see separate entry for the Director's Cut version which uses a different engine
 Genre	Adventure
 Tags
 Year	2016
@@ -6716,9 +6716,9 @@ Game	System Shock
 Id	374
 Engine	System Shock engine
 Setup
-Runtime	shockolate
+Runtime	shockolate / wine
 Store	https://www.gog.com/game/system_shock_enhanced_edition
-Hints	only works with the Classic Edition; Enhanced Edition is not supported
+Hints	shockolate only works with the Classic Edition; use wine for enhanced edition
 Genre	Immersive Sim
 Tags
 Year	1994
@@ -6727,7 +6727,7 @@ Pub	Origin Systems
 Version
 Status	4 (2021-01-12)
 Added	1970-01-01
-Updated	2023-05-07
+Updated	2026-12-15
 IgdbId	23
 
 Game	Takara Cards
@@ -12125,9 +12125,9 @@ Year	2026
 Dev	CD PROJEKT RED
 Pub	CD PROJEKT RED
 Version
-Status	1 (2026-10-16)
+Status	0 (2026-12-15) broke with wine 11.23 update
 Added	2026-10-16
-Updated	2026-10-16
+Updated	2026-12-15
 IgdbId	415005
 
 Game	Middle-earth: Shadow of Mordor Game of the Year Edition
@@ -12377,9 +12377,9 @@ Year	2017
 Dev	Monolith Productions
 Pub	WB Games
 Version
-Status	1 (2026-10-19)
+Status	0 (2026-12-15) doesn't complete launch since wine 11.23 update
 Added	2026-10-19
-Updated	2026-10-19
+Updated	2026-12-15
 IgdbId	27421
 
 Game	Elite Dangerous
@@ -13913,3 +13913,633 @@ Status	5 (2026-12-12)
 Added	2026-12-12
 Updated	2026-12-12
 IgdbId	3070
+
+Game	Battlestar Galactica: Scattered Hopes
+Id	775
+Engine
+Setup
+Runtime	wine
+Store	https://www.gog.com/en/game/battlestar_galactica_scattered_hopes
+Hints
+Genre	RTS
+Tags	scifi, indie, atmospheric, roguelite
+Year	2026
+Dev	Alt Shift
+Pub	DotEmu
+Version
+Status	1 (2026-12-15)
+Added	2026-12-15
+Updated	2026-12-15
+IgdbId	361822
+
+Game	Blood: Fresh Supply
+Id	776
+Engine
+Setup
+Runtime	wine
+Store
+Hints	delisted from GOG.com
+Genre	FPS
+Tags	retro, cult classic
+Year	2019
+Dev	Monolith Productions
+Pub
+Version
+Status	1 (2026-12-15)
+Added	2026-12-15
+Updated	2026-12-15
+IgdbId	7644
+
+Game	Darksiders III
+Id	777
+Engine
+Setup
+Runtime	wine
+Store	https://www.gog.com/en/game/darksiders_iii
+Hints
+Genre	Action Adventure
+Tags	fantasy, story-rich, atmospheric
+Year	2018
+Dev	Gunfire Games
+Pub	THQ Nordic GmbH
+Version
+Status	1 (2026-12-15)
+Added	2026-12-15
+Updated	2026-12-15
+IgdbId	28380
+
+Game	Deep Sky Derelicts
+Id	778
+Engine
+Setup
+Runtime	wine
+Store	https://www.gog.com/en/game/deep_sky_derelicts
+Hints
+Genre	Tactical RPG
+Tags	scifi, indie
+Year	2018
+Dev	Snowhound Games
+Pub	Fulqrum Publishing
+Version
+Status	1 (2026-12-15)
+Added	2026-12-15
+Updated	2026-12-15
+IgdbId	54793
+
+Game	Driftland: The Magic Revival
+Id	779
+Engine
+Setup
+Runtime	wine
+Store	https://www.gog.com/en/game/driftland_the_magic_revival
+Hints	launches in Russian/Cyrillic by default (wine port bug)
+Genre	RTS
+Tags	fantasy, management, strategy
+Year	2019
+Dev	Star Drifters
+Pub	Star Drifters
+Version
+Status	1 (2026-12-15)
+Added	2026-12-15
+Updated	2026-12-15
+IgdbId	69455
+
+Game	The Forgotten City
+Id	780
+Engine
+Setup
+Runtime	wine
+Store	https://www.gog.com/en/game/the_forgotten_city
+Hints
+Genre	Adventure
+Tags	RPG, exploration, first-person, mystery, investigation, time-loop, philosophical, indie
+Year	2021
+Dev	Modern Storyteller
+Pub	Dear Villagers
+Version
+Status	1 (2026-12-15)
+Added	2026-12-15
+Updated	2026-12-15
+IgdbId	103320
+
+Game	Gwent: Rogue Mage
+Id	781
+Engine
+Setup
+Runtime	wine
+Store	https://www.gog.com/en/game/gwent_rogue_mage
+Hints
+Genre	Card Game
+Tags	roguelite, strategy, turn-based, fantasy
+Year	2022
+Dev	CD PROJEKT RED
+Pub	CD PROJEKT RED
+Version
+Status	1 (2026-12-15)
+Added	2026-12-15
+Updated	2026-12-15
+IgdbId	208307
+
+Game	Ikenfell
+Id	782
+Engine
+Setup
+Runtime	wine
+Store	https://www.gog.com/en/game/ikenfell
+Hints
+Genre	RPG
+Tags	turn-based, fantasy, indie, female protagonist
+Year	2020
+Dev	Happy Ray Games
+Pub	Humble Games
+Version
+Status	1 (2026-12-15)
+Added	2026-12-15
+Updated	2026-12-15
+IgdbId	23873
+
+Game	Kathy Rain: Director's Cut
+Id	783
+Engine
+Setup
+Runtime	wine
+Store	https://www.gog.com/en/game/kathy_rain_directors_cut
+Hints
+Genre	Point-and-Click Adventure
+Tags	female protagonist, indie, story-rich, puzzle, atmospheric
+Year	2021
+Dev	Clifftop Games
+Pub	Raw Fury
+Version
+Status	1 (2026-12-15)
+Added	2026-12-15
+Updated	2026-12-15
+IgdbId	142770
+
+Game	Lacuna - A Sci-Fi Noir Adventure
+Id	784
+Engine
+Setup
+Runtime	wine
+Store	https://www.gog.com/en/game/lacuna_a_scifi_noir_adventure
+Hints
+Genre	Adventure
+Tags	indie, detective, mystery, story-rich, scifi
+Year	2021
+Dev	DigiTales Interactive
+Pub	Assemble Entertainment
+Version
+Status	1 (2026-12-15)
+Added	2026-12-15
+Updated	2026-12-15
+IgdbId	138733
+
+Game	Old World
+Id	785
+Engine
+Setup
+Runtime	wine
+Store	https://www.gog.com/en/game/old_world
+Hints
+Genre	4X Strategy
+Tags	turn-based, strategy, historical, diplomacy
+Year	2022
+Dev	Mohawk Games
+Pub	Hooded Horse
+Version
+Status	1 (2026-12-15)
+Added	2026-12-15
+Updated	2026-12-15
+IgdbId	133674
+
+Game	Onde
+Id	786
+Engine
+Setup
+Runtime	wine
+Store	https://www.gog.com/en/game/onde
+Hints
+Genre	Adventure
+Tags	arcade, indie, atmospheric, puzzle, casual
+Year	2022
+Dev	Lance, 3-50
+Pub	Assemble Entertainment
+Version
+Status	1 (2026-12-15)
+Added	2026-12-15
+Updated	2026-12-15
+IgdbId	165276
+
+Game	Outcast - Second Contact
+Id	787
+Engine
+Setup
+Runtime	wine
+Store	https://www.gog.com/en/game/outcast_second_contact
+Hints
+Genre	Action Adventure
+Tags	scifi, story-rich, exploration
+Year	2017
+Dev	Appeal
+Pub	Plug In Digital
+Version
+Status	1 (2026-12-15)
+Added	2026-12-15
+Updated	2026-12-15
+IgdbId	23175
+
+Game	Oxenfree
+Id	788
+Engine
+Setup
+Runtime	wine
+Store	https://www.gog.com/en/game/oxenfree
+Hints
+Genre	Adventure
+Tags	horror, story-rich, atmospheric, female protagonist
+Year	2016
+Dev	Night School Studios
+Pub	Night School Studios
+Version
+Status	1 (2026-12-15)
+Added	2026-12-15
+Updated	2026-12-15
+IgdbId	14587
+
+Game	A Plague Tale: Innocence
+Id	789
+Engine
+Setup
+Runtime	wine
+Store	https://www.gog.com/en/game/a_plague_tale_innocence
+Hints
+Genre	Action Adventure
+Tags	story-rich, atmospheric, France, female protagonist, stealth
+Year	2019
+Dev	Asobo Studios
+Pub	Focus Entertainment
+Version
+Status	1 (2026-12-15)
+Added	2026-12-15
+Updated	2026-12-15
+IgdbId	27316
+
+Game	Prison Architect
+Id	790
+Engine
+Setup
+Runtime	wine
+Store	https://www.gog.com/en/game/prison_architect
+Hints
+Genre	Simulation
+Tags	managerial, real-time, resource management
+Year	2015
+Dev	Introversion Software
+Pub	Paradox Interactive
+Version
+Status	3 (2026-12-15) audio stutters
+Added	2026-12-15
+Updated	2026-12-15
+IgdbId	1338
+
+Game	Rise of the Tomb Raider: 20 Year Celebration
+Id	791
+Engine
+Setup
+Runtime	wine
+Store	https://www.gog.com/en/game/rise_of_the_tomb_raider_20_year_celebration
+Hints
+Genre	Action Adventure
+Tags	survival, female protagonist, atmospheric, exploration
+Year	2016
+Dev	Eidos-Montreal, Crystal Dynamics, Nixxes
+Pub	Crystal Dynamics
+Version
+Status	1 (2026-12-15)
+Added	2026-12-15
+Updated	2026-12-15
+IgdbId	23331
+
+Game	Roadwarden
+Id	792
+Engine
+Setup
+Runtime	wine
+Store	https://www.gog.com/en/game/roadwarden
+Hints
+Genre	RPG
+Tags	adventure, fantasy, story-rich, atmospheric
+Year	2022
+Dev	Moral Anxiety Studio
+Pub	Assemble Entertainment
+Version
+Status	1 (2026-12-15)
+Added	2026-12-15
+Updated	2026-12-15
+IgdbId	118875
+
+Game	Saints Row IV: Re-Elected
+Id	793
+Engine
+Setup
+Runtime	wine
+Store	https://www.gog.com/en/game/saints_row_iv_reelected
+Hints	defaults to German language (wine port bug)
+Genre	Action
+Tags	open-world, humour, third-person
+Year	2013
+Dev	Deep Silver Volition
+Pub	Deep Silver
+Version
+Status	1 (2026-12-15)
+Added	2026-12-15
+Updated	2026-12-15
+IgdbId	7707
+
+Game	Styx: Shards of Darkness
+Id	794
+Engine
+Setup
+Runtime	wine
+Store	https://www.gog.com/en/game/styx_shards_of_darkness
+Hints
+Genre	Stealth
+Tags	action, adventure, fantasy, third-person
+Year	2017
+Dev	Cyanide Studio
+Pub	Nacon
+Version
+Status	1 (2026-12-15)
+Added	2026-12-15
+Updated	2026-12-15
+IgdbId	13554
+
+Game	Super Meat Boy 3D
+Id	795
+Engine
+Setup
+Runtime	wine
+Store	https://www.gog.com/en/game/super_meat_boy_3d
+Hints
+Genre	Platformer
+Tags	action, indie, funny, violent
+Year	2026
+Dev	Sluggerfly, Team Meat
+Pub	Headup
+Version
+Status	1 (2026-12-15)
+Added	2026-12-15
+Updated	2026-12-15
+IgdbId	348175
+
+Game	Thronebreaker: The Witcher Tales
+Id	796
+Engine
+Setup
+Runtime	wine
+Store	https://www.gog.com/en/game/thronebreaker_the_witcher_tales
+Hints
+Genre	RPG
+Tags	fantasy, card-game, story-rich, decisions matter, strategy
+Year	2018
+Dev	CD PROJECT RED
+Pub	CD PROJECT RED
+Version
+Status	1 (2026-12-15)
+Added	2026-12-15
+Updated	2026-12-15
+IgdbId	107300
+
+Game	Vampyr
+Id	797
+Engine
+Setup
+Runtime	wine
+Store	https://www.gog.com/en/game/vampyr
+Hints
+Genre	Action Adventure
+Tags	role-playing, horror, vampires, atmospheric, dark
+Year	2018
+Dev	DON'T NOD
+Pub	Focus Entertainment
+Version
+Status	1 (2026-12-15)
+Added	2026-12-15
+Updated	2026-12-15
+IgdbId	8729
+
+Game	Plants vs. Zombies: Replanted
+Id	798
+Engine
+Setup
+Runtime	wine
+Store	https://store.steampowered.com/app/3654560/Plants_vs_Zombies_Replanted/
+Hints	via wine-steam (in wine-extras package)
+Genre	Tower Defense
+Tags	remaster, cult, cartoony, colourful
+Year	2025
+Dev	PopCap Games, The Lost Pixels
+Pub	Electronic Arts
+Version
+Status	1 (2026-12-15)
+Added	2026-12-15
+Updated	2026-12-15
+IgdbId	358529
+
+Game	Bread & Fred
+Id	799
+Engine
+Setup
+Runtime	wine
+Store	https://store.epicgames.com/p/bread-and-fred-1db362
+Hints
+Genre	Platformer
+Tags	casual, indie, co-op
+Year	2023
+Dev	Sand Castles Studio
+Pub	Atari
+Version
+Status	1 (2026-12-15)
+Added	2026-12-15
+Updated	2026-12-15
+IgdbId	204524
+
+Game	Conarium
+Id	800
+Engine
+Setup
+Runtime	wine
+Store	https://store.epicgames.com/p/conarium
+Hints
+Genre	Puzzle Game
+Tags	indie, horror, puzzle
+Year	2017
+Dev	Zoetrope Interactive
+Pub	Iceberg Interactive
+Version
+Status	1 (2026-12-15)
+Added	2026-12-15
+Updated	2026-12-15
+IgdbId	24856
+
+Game	Kerbal Space Program
+Id	801
+Engine
+Setup
+Runtime	wine
+Store	https://store.epicgames.com/p/kerbal-space-program
+Hints
+Genre	Simulation
+Tags	rockets, space, engineering
+Year	2015
+Dev	Squad
+Pub	The Kerbal Company
+Version
+Status	1 (2026-12-15)
+Added	2026-12-15
+Updated	2026-12-15
+IgdbId	3102
+
+Game	LEGO Star Wars: The Skywalker Saga
+Id	802
+Engine
+Setup
+Runtime	wine
+Store	https://store.epicgames.com/p/lego-star-wars-the-skywalker-saga
+Hints
+Genre	action adventure
+Tags	humour, scifi
+Year	2022
+Dev	TT Games
+Pub	Warner Bros. Games
+Version
+Status	1 (2026-12-15)
+Added	2026-12-15
+Updated	2026-12-15
+IgdbId	119305
+
+Game	Nuclear Throne
+Id	803
+Engine
+Setup
+Runtime	wine
+Store	https://store.epicgames.com/p/nuclear-throne
+Hints
+Genre	Action Roguelite
+Tags	RPG, scifi
+Year	2015
+Dev	Vlambeer
+Pub	Vlambeer
+Version
+Status	1 (2026-12-15)
+Added	2026-12-15
+Updated	2026-12-15
+IgdbId	3227
+
+Game	Outer Wilds
+Id	804
+Engine
+Setup
+Runtime	wine
+Store	https://store.epicgames.com/p/outerwilds
+Hints
+Genre	Adventure
+Tags	exploration, narration, time-loop
+Year	2019
+Dev	Mobius Digital
+Pub	Annapurna Interactive
+Version
+Status	1 (2026-12-15)
+Added	2026-12-15
+Updated	2026-12-15
+IgdbId	11737
+
+Game	Path of Exile 2
+Id	805
+Engine
+Setup
+Runtime	wine
+Store	https://store.epicgames.com/p/path-of-exile-2
+Hints
+Genre	Action RPG
+Tags	role-playing, dark fantasy, hack and slash, free-to-play
+Year	2026
+Dev	Grinding Gear Games
+Pub	Grinding Gear Games
+Version
+Status	1 (2026-12-15)
+Added	2026-12-15
+Updated	2026-12-15
+IgdbId	125642
+
+Game	ScourgeBringer
+Id	806
+Engine
+Setup
+Runtime	wine
+Store	https://store.epicgames.com/p/scourgebringer
+Hints
+Genre	Action
+Tags	indie
+Year	2020
+Dev	Flying Oak Games
+Pub	Dear Villagers
+Version
+Status	1 (2026-12-15)
+Added	2026-12-15
+Updated	2026-12-15
+IgdbId	115899
+
+Game	We Were Here Together
+Id	807
+Engine
+Setup
+Runtime	wine
+Store	https://store.epicgames.com/p/we-were-here-together-6a6d66
+Hints
+Genre	Puzzle Game
+Tags	indie, adventure, co-op
+Year	2019
+Dev	Total Mayhem Games
+Pub	Total Mayhem Games
+Version
+Status	1 (2026-12-15)
+Added	2026-12-15
+Updated	2026-12-15
+IgdbId	109535
+
+Game	Catlateral Damage: Remeowstered
+Id	808
+Engine
+Setup
+Runtime	wine
+Store	https://manekoware.itch.io/catlateral-damage-remeowstered
+Hints
+Genre	Simulation
+Tags	indie, cats, funny, first-person, colourful, physics
+Year	2021
+Dev	Manekoware
+Pub	Manekoware
+Version
+Status	1 (2026-12-15)
+Added	2026-12-15
+Updated	2026-12-15
+IgdbId	135589
+
+Game	Hero's Hour
+Id	809
+Engine
+Setup
+Runtime	wine
+Store	https://thingonitsown.itch.io/heros-hour
+Hints
+Genre	Strategy
+Tags	indie, adventure, real-time, turn-based
+Year	2021
+Dev	ThingOnItsOwn
+Pub	ThingOnItsOwn
+Version
+Status	1 (2026-12-15)
+Added	2026-12-15
+Updated	2026-12-15
+IgdbId	145822

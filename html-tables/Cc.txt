@@ -303,6 +303,25 @@
   <td>281983</td>
 </tr>
 <tr>
+  <td>808</td>
+  <td>Catlateral Damage: Remeowstered</td>
+  <td></td>
+  <td>StatusDate: 2026-12-15T00:00:00.000Z, StatusNumber: 1, StatusText: launches</td>
+  <td>https://manekoware.itch.io/catlateral-damage-remeowstered</td>
+  <td></td>
+  <td>Simulation</td>
+  <td>cats, colourful, first-person, funny, indie, physics</td>
+  <td>Manekoware</td>
+  <td>Manekoware</td>
+  <td></td>
+  <td></td>
+  <td>wine</td>
+  <td>2021-01-01T00:00:00.000Z</td>
+  <td>2026-12-15T00:00:00.000Z</td>
+  <td>2026-12-15T00:00:00.000Z</td>
+  <td>135589</td>
+</tr>
+<tr>
   <td>556</td>
   <td>Cattle Country</td>
   <td></td>
@@ -586,6 +605,25 @@
   <td>1970-01-01T00:00:00.000Z</td>
   <td>1970-01-01T00:00:00.000Z</td>
   <td>295</td>
+</tr>
+<tr>
+  <td>800</td>
+  <td>Conarium</td>
+  <td></td>
+  <td>StatusDate: 2026-12-15T00:00:00.000Z, StatusNumber: 1, StatusText: launches</td>
+  <td>https://store.epicgames.com/p/conarium</td>
+  <td></td>
+  <td>Puzzle Game</td>
+  <td>horror, indie, puzzle</td>
+  <td>Zoetrope Interactive</td>
+  <td>Iceberg Interactive</td>
+  <td></td>
+  <td></td>
+  <td>wine</td>
+  <td>2017-01-01T00:00:00.000Z</td>
+  <td>2026-12-15T00:00:00.000Z</td>
+  <td>2026-12-15T00:00:00.000Z</td>
+  <td>24856</td>
 </tr>
 <tr>
   <td>602</td>

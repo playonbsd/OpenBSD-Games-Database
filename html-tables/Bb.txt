@@ -211,18 +211,18 @@
   <td>29</td>
   <td>Barony</td>
   <td></td>
-  <td></td>
+  <td>StatusDate: 2026-12-15T00:00:00.000Z, StatusNumber: 1, StatusText: launches</td>
   <td>https://www.gog.com/game/barony_cursed_edition, https://www.humblebundle.com/store/barony, https://store.steampowered.com/app/371970</td>
-  <td></td>
+  <td>previous native port 'barony' isn't maintainable, but runs in wine</td>
   <td>Dungeon Crawler</td>
   <td>first-person, indie, open-source</td>
   <td>Turning Wheel LLC</td>
   <td></td>
   <td></td>
   <td></td>
-  <td>barony</td>
+  <td>wine</td>
   <td>2015-01-01T00:00:00.000Z</td>
-  <td>1970-01-01T00:00:00.000Z</td>
+  <td>2026-12-15T00:00:00.000Z</td>
   <td>1970-01-01T00:00:00.000Z</td>
   <td>35189</td>
 </tr>
@@ -301,6 +301,25 @@
   <td>2024-07-14T00:00:00.000Z</td>
   <td>2024-07-14T00:00:00.000Z</td>
   <td>2365</td>
+</tr>
+<tr>
+  <td>775</td>
+  <td>Battlestar Galactica: Scattered Hopes</td>
+  <td></td>
+  <td>StatusDate: 2026-12-15T00:00:00.000Z, StatusNumber: 1, StatusText: launches</td>
+  <td>https://www.gog.com/en/game/battlestar_galactica_scattered_hopes</td>
+  <td></td>
+  <td>RTS</td>
+  <td>atmospheric, indie, roguelite, scifi</td>
+  <td>Alt Shift</td>
+  <td>DotEmu</td>
+  <td></td>
+  <td></td>
+  <td>wine</td>
+  <td>2026-01-01T00:00:00.000Z</td>
+  <td>2026-12-15T00:00:00.000Z</td>
+  <td>2026-12-15T00:00:00.000Z</td>
+  <td>361822</td>
 </tr>
 <tr>
   <td>729</td>
@@ -645,6 +664,25 @@
   <td>7644</td>
 </tr>
 <tr>
+  <td>776</td>
+  <td>Blood: Fresh Supply</td>
+  <td></td>
+  <td>StatusDate: 2026-12-15T00:00:00.000Z, StatusNumber: 1, StatusText: launches</td>
+  <td></td>
+  <td>delisted from GOG.com</td>
+  <td>FPS</td>
+  <td>cult classic, retro</td>
+  <td>Monolith Productions</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td>wine</td>
+  <td>2019-01-01T00:00:00.000Z</td>
+  <td>2026-12-15T00:00:00.000Z</td>
+  <td>2026-12-15T00:00:00.000Z</td>
+  <td>7644</td>
+</tr>
+<tr>
   <td>40</td>
   <td>Blossom Tales II: The Minotaur Prince</td>
   <td></td>
@@ -719,6 +757,25 @@
   <td>2024-09-22T00:00:00.000Z</td>
   <td>2024-09-22T00:00:00.000Z</td>
   <td></td>
+</tr>
+<tr>
+  <td>799</td>
+  <td>Bread & Fred</td>
+  <td></td>
+  <td>StatusDate: 2026-12-15T00:00:00.000Z, StatusNumber: 1, StatusText: launches</td>
+  <td>https://store.epicgames.com/p/bread-and-fred-1db362</td>
+  <td></td>
+  <td>Platformer</td>
+  <td>casual, co-op, indie</td>
+  <td>Sand Castles Studio</td>
+  <td>Atari</td>
+  <td></td>
+  <td></td>
+  <td>wine</td>
+  <td>2023-01-01T00:00:00.000Z</td>
+  <td>2026-12-15T00:00:00.000Z</td>
+  <td>2026-12-15T00:00:00.000Z</td>
+  <td>204524</td>
 </tr>
 <tr>
   <td>43</td>

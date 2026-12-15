@@ -56,6 +56,25 @@
   <td>8819</td>
 </tr>
 <tr>
+  <td>789</td>
+  <td>A Plague Tale: Innocence</td>
+  <td></td>
+  <td>StatusDate: 2026-12-15T00:00:00.000Z, StatusNumber: 1, StatusText: launches</td>
+  <td>https://www.gog.com/en/game/a_plague_tale_innocence</td>
+  <td></td>
+  <td>Action Adventure</td>
+  <td>France, atmospheric, female protagonist, stealth, story-rich</td>
+  <td>Asobo Studios</td>
+  <td>Focus Entertainment</td>
+  <td></td>
+  <td></td>
+  <td>wine</td>
+  <td>2019-01-01T00:00:00.000Z</td>
+  <td>2026-12-15T00:00:00.000Z</td>
+  <td>2026-12-15T00:00:00.000Z</td>
+  <td>27316</td>
+</tr>
+<tr>
   <td>487</td>
   <td>A Solitaire Mystery</td>
   <td>1.1</td>

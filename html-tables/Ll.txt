@@ -18,6 +18,25 @@
   <td>194745</td>
 </tr>
 <tr>
+  <td>802</td>
+  <td>LEGO Star Wars: The Skywalker Saga</td>
+  <td></td>
+  <td>StatusDate: 2026-12-15T00:00:00.000Z, StatusNumber: 1, StatusText: launches</td>
+  <td>https://store.epicgames.com/p/lego-star-wars-the-skywalker-saga</td>
+  <td></td>
+  <td>action adventure</td>
+  <td>humour, scifi</td>
+  <td>TT Games</td>
+  <td>Warner Bros. Games</td>
+  <td></td>
+  <td></td>
+  <td>wine</td>
+  <td>2022-01-01T00:00:00.000Z</td>
+  <td>2026-12-15T00:00:00.000Z</td>
+  <td>2026-12-15T00:00:00.000Z</td>
+  <td>119305</td>
+</tr>
+<tr>
   <td>209</td>
   <td>Labyrinth of Legendary Loot</td>
   <td>1.12</td>
@@ -35,6 +54,25 @@
   <td>2023-10-09T00:00:00.000Z</td>
   <td>2023-10-09T00:00:00.000Z</td>
   <td>176520</td>
+</tr>
+<tr>
+  <td>784</td>
+  <td>Lacuna - A Sci-Fi Noir Adventure</td>
+  <td></td>
+  <td>StatusDate: 2026-12-15T00:00:00.000Z, StatusNumber: 1, StatusText: launches</td>
+  <td>https://www.gog.com/en/game/lacuna_a_scifi_noir_adventure</td>
+  <td></td>
+  <td>Adventure</td>
+  <td>detective, indie, mystery, scifi, story-rich</td>
+  <td>DigiTales Interactive</td>
+  <td>Assemble Entertainment</td>
+  <td></td>
+  <td></td>
+  <td>wine</td>
+  <td>2021-01-01T00:00:00.000Z</td>
+  <td>2026-12-15T00:00:00.000Z</td>
+  <td>2026-12-15T00:00:00.000Z</td>
+  <td>138733</td>
 </tr>
 <tr>
   <td>432</td>
