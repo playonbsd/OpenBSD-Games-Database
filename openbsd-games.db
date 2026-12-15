@@ -13072,7 +13072,7 @@ Engine
 Setup
 Runtime	wine
 Store	https://store.steampowered.com/app/270880/American_Truck_Simulator/
-Hints	Windows Steam via wine-steam (wine-extras) in a 64-bit prefix (e.g. WINEPREFIX=~/.wine-steam); raise ulimit -d. Use DXVK 3.2 x64 (needs Vulkan 1.4, radv/Mesa 25) with native overrides for d3d8, d3d9, d3d10core, d3d11, dxgi. Copy 64-bit MSVC runtime DLLs (VC++ 2010, 2012, 2015-2022, d3dcompiler_43/47) into system32 with native,builtin overrides for msvcr100, msvcp100, msvcr110, msvcp110, d3dcompiler_43, d3dcompiler_47.
+Hints
 Genre	Driving Simulator
 Tags	open-world, simulation, casual
 Year	2016
@@ -13902,7 +13902,7 @@ Engine
 Setup
 Runtime	wine
 Store	https://store.steampowered.com/app/227300/Euro_Truck_Simulator_2/
-Hints	Windows Steam via wine-steam (wine-extras) in a 64-bit prefix (e.g. WINEPREFIX=~/.wine-steam); raise ulimit -d. Use DXVK 3.2 x64 (needs Vulkan 1.4, radv/Mesa 25) with native overrides for d3d8, d3d9, d3d10core, d3d11, dxgi. Copy 64-bit MSVC runtime DLLs (VC++ 2010, 2012, 2015-2022, d3dcompiler_43/47) into system32 with native,builtin overrides for msvcr100, msvcp100, msvcr110, msvcp110, d3dcompiler_43, d3dcompiler_47.
+Hints
 Genre	Driving Simulator
 Tags	open-world, simulation, casual
 Year	2012
