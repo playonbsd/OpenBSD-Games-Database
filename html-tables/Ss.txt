@@ -1462,6 +1462,25 @@
   <td>103219</td>
 </tr>
 <tr>
+  <td>816</td>
+  <td>Stray</td>
+  <td></td>
+  <td>StatusDate: 2026-12-20T00:00:00.000Z, StatusNumber: 1, StatusText: launches</td>
+  <td>https://store.epicgames.com/p/stray-42d658</td>
+  <td></td>
+  <td>Adventure</td>
+  <td>atmospheric, feline, indie</td>
+  <td>BlueTwelve Studio</td>
+  <td>Annapurna Interactive</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td>2022-01-01T00:00:00.000Z</td>
+  <td>2026-12-20T00:00:00.000Z</td>
+  <td>2026-12-20T00:00:00.000Z</td>
+  <td>110248</td>
+</tr>
+<tr>
   <td>711</td>
   <td>Streets of Rogue</td>
   <td></td>

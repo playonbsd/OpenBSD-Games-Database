@@ -20013,6 +20013,38 @@
     "Year": "2021-01-01T00:00:00.000Z"
   },
   {
+    "Added": "2026-12-20T00:00:00.000Z",
+    "Dev": "BlueTwelve Studio",
+    "Engine": "",
+    "Game": "Stray",
+    "Genre": [
+      "Adventure"
+    ],
+    "Hints": "",
+    "Id": "816",
+    "IgdbId": "110248",
+    "Pub": "Annapurna Interactive",
+    "Runtime": "",
+    "Setup": "",
+    "Status": {
+      "StatusComment": "",
+      "StatusDate": "2026-12-20T00:00:00.000Z",
+      "StatusNumber": "1",
+      "StatusText": "launches"
+    },
+    "Store": [
+      "https://store.epicgames.com/p/stray-42d658"
+    ],
+    "Tags": [
+      "atmospheric",
+      "feline",
+      "indie"
+    ],
+    "Updated": "2026-12-20T00:00:00.000Z",
+    "Version": "",
+    "Year": "2022-01-01T00:00:00.000Z"
+  },
+  {
     "Added": "2026-10-31T00:00:00.000Z",
     "Dev": "Matt Dabrowski",
     "Engine": "",

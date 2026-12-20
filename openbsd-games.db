@@ -14651,3 +14651,21 @@ Status	1 (2026-12-20)
 Added	2026-12-20
 Updated	2026-12-20
 IgdbId	151353
+
+Game	Stray
+Id	816
+Engine
+Setup
+Runtime
+Store	https://store.epicgames.com/p/stray-42d658
+Hints
+Genre	Adventure
+Tags	indie, feline, atmospheric
+Year	2022
+Dev	BlueTwelve Studio
+Pub	Annapurna Interactive
+Version
+Status	1 (2026-12-20)
+Added	2026-12-20
+Updated	2026-12-20
+IgdbId	110248
