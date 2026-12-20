@@ -37,6 +37,25 @@
   <td>119305</td>
 </tr>
 <tr>
+  <td>814</td>
+  <td>LISA: Definitive Edition</td>
+  <td></td>
+  <td>StatusDate: 2026-12-20T00:00:00.000Z, StatusNumber: 1, StatusText: launches</td>
+  <td>https://store.epicgames.com/p/lisa-the-painful-0c7e2a</td>
+  <td></td>
+  <td>Adventure</td>
+  <td>RPG, gore, indie</td>
+  <td>Dingaling Productions</td>
+  <td>Serenity Forge</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td>2023-01-01T00:00:00.000Z</td>
+  <td>2026-12-20T00:00:00.000Z</td>
+  <td>2026-12-20T00:00:00.000Z</td>
+  <td>252184</td>
+</tr>
+<tr>
   <td>209</td>
   <td>Labyrinth of Legendary Loot</td>
   <td>1.12</td>

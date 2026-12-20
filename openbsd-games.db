@@ -14561,3 +14561,93 @@ Status	1 (2026-12-15)
 Added	2026-12-15
 Updated	2026-12-15
 IgdbId	53
+
+Game	Two Point Hospital
+Id	811
+Engine
+Setup
+Runtime
+Store	https://www.gog.com/en/game/two_point_hospital
+Hints
+Genre	Management Sim
+Tags	simulation, humour, casual, funny
+Year	2018
+Dev	Two Point Studios
+Pub	SEGA
+Version
+Status	1 (2026-12-20)
+Added	2026-12-20
+Updated	2026-12-20
+IgdbId	82117
+
+Game	Crying Suns
+Id	812
+Engine
+Setup
+Runtime
+Store	https://store.epicgames.com/p/crying-suns
+Hints
+Genre	Roguelite Tactics
+Tags	indie, space, RPG, strategy
+Year	2019
+Dev	Alt Shift
+Pub	Alternative Shift SAS
+Version
+Status	1 (2026-12-20)
+Added	2026-12-20
+Updated	2026-12-20
+IgdbId	95032
+
+Game	Graveyard Keeper
+Id	813
+Engine
+Setup
+Runtime
+Store	https://store.epicgames.com/p/graveyard-keeper-fa5116
+Hints
+Genre	Graveyard Simulation
+Tags	indie, adventure
+Year	2018
+Dev	Lazy Bear Games
+Pub	tinyBuild
+Version
+Status	1 (2026-12-20)
+Added	2026-12-20
+Updated	2026-12-20
+IgdbId	27384
+
+Game	LISA: Definitive Edition
+Id	814
+Engine
+Setup
+Runtime
+Store	https://store.epicgames.com/p/lisa-the-painful-0c7e2a
+Hints
+Genre	Adventure
+Tags	indie, RPG, gore
+Year	2023
+Dev	Dingaling Productions
+Pub	Serenity Forge
+Version
+Status	1 (2026-12-20)
+Added	2026-12-20
+Updated	2026-12-20
+IgdbId	252184
+
+Game	PlateUp!
+Id	815
+Engine
+Setup
+Runtime
+Store	https://store.epicgames.com/p/plateup-a99631
+Hints
+Genre	Roguelite Management Sim
+Tags	indie, cooking
+Year	2022
+Dev	It's happening
+Pub	Yogscast Games Limited
+Version
+Status	1 (2026-12-20)
+Added	2026-12-20
+Updated	2026-12-20
+IgdbId	151353

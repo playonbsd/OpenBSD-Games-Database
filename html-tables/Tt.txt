@@ -1538,6 +1538,25 @@
   <td>260400</td>
 </tr>
 <tr>
+  <td>811</td>
+  <td>Two Point Hospital</td>
+  <td></td>
+  <td>StatusDate: 2026-12-20T00:00:00.000Z, StatusNumber: 1, StatusText: launches</td>
+  <td>https://www.gog.com/en/game/two_point_hospital</td>
+  <td></td>
+  <td>Management Sim</td>
+  <td>casual, funny, humour, simulation</td>
+  <td>Two Point Studios</td>
+  <td>SEGA</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td>2018-01-01T00:00:00.000Z</td>
+  <td>2026-12-20T00:00:00.000Z</td>
+  <td>2026-12-20T00:00:00.000Z</td>
+  <td>82117</td>
+</tr>
+<tr>
   <td>393</td>
   <td>Tyrian 2000</td>
   <td></td>

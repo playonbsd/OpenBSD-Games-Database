@@ -797,6 +797,25 @@
   <td>142076</td>
 </tr>
 <tr>
+  <td>812</td>
+  <td>Crying Suns</td>
+  <td></td>
+  <td>StatusDate: 2026-12-20T00:00:00.000Z, StatusNumber: 1, StatusText: launches</td>
+  <td>https://store.epicgames.com/p/crying-suns</td>
+  <td></td>
+  <td>Roguelite Tactics</td>
+  <td>RPG, indie, space, strategy</td>
+  <td>Alt Shift</td>
+  <td>Alternative Shift SAS</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td>2019-01-01T00:00:00.000Z</td>
+  <td>2026-12-20T00:00:00.000Z</td>
+  <td>2026-12-20T00:00:00.000Z</td>
+  <td>95032</td>
+</tr>
+<tr>
   <td>673</td>
   <td>Crypt of the NecroDancer</td>
   <td></td>

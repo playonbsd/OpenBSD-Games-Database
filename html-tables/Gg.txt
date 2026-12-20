@@ -303,6 +303,25 @@
   <td></td>
 </tr>
 <tr>
+  <td>813</td>
+  <td>Graveyard Keeper</td>
+  <td></td>
+  <td>StatusDate: 2026-12-20T00:00:00.000Z, StatusNumber: 1, StatusText: launches</td>
+  <td>https://store.epicgames.com/p/graveyard-keeper-fa5116</td>
+  <td></td>
+  <td>Graveyard Simulation</td>
+  <td>adventure, indie</td>
+  <td>Lazy Bear Games</td>
+  <td>tinyBuild</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td>2018-01-01T00:00:00.000Z</td>
+  <td>2026-12-20T00:00:00.000Z</td>
+  <td>2026-12-20T00:00:00.000Z</td>
+  <td>27384</td>
+</tr>
+<tr>
   <td>156</td>
   <td>Gravity Ace</td>
   <td></td>

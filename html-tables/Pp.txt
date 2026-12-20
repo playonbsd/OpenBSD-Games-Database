@@ -417,6 +417,25 @@
   <td>358529</td>
 </tr>
 <tr>
+  <td>815</td>
+  <td>PlateUp!</td>
+  <td></td>
+  <td>StatusDate: 2026-12-20T00:00:00.000Z, StatusNumber: 1, StatusText: launches</td>
+  <td>https://store.epicgames.com/p/plateup-a99631</td>
+  <td></td>
+  <td>Roguelite Management Sim</td>
+  <td>cooking, indie</td>
+  <td>It's happening</td>
+  <td>Yogscast Games Limited</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td>2022-01-01T00:00:00.000Z</td>
+  <td>2026-12-20T00:00:00.000Z</td>
+  <td>2026-12-20T00:00:00.000Z</td>
+  <td>151353</td>
+</tr>
+<tr>
   <td>275</td>
   <td>Poems & Codes</td>
   <td>demo</td>

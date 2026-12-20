@@ -219,7 +219,8 @@
       "2026-11-27T00:00:00.000Z": 1,
       "2026-11-30T00:00:00.000Z": 15,
       "2026-12-12T00:00:00.000Z": 1,
-      "2026-12-15T00:00:00.000Z": 36
+      "2026-12-15T00:00:00.000Z": 36,
+      "2026-12-20T00:00:00.000Z": 5
     },
     "Year": {
       "1970-01-01T00:00:00.000Z": 284,
@@ -228,7 +229,7 @@
       "2023-01-01T00:00:00.000Z": 75,
       "2024-01-01T00:00:00.000Z": 96,
       "2025-01-01T00:00:00.000Z": 31,
-      "2026-01-01T00:00:00.000Z": 265
+      "2026-01-01T00:00:00.000Z": 270
     },
     "YearMonth": {
       "1970-01-01T00:00:00.000Z": 284,
@@ -283,7 +284,7 @@
       "2026-09-01T00:00:00.000Z": 17,
       "2026-10-01T00:00:00.000Z": 84,
       "2026-11-01T00:00:00.000Z": 62,
-      "2026-12-01T00:00:00.000Z": 37
+      "2026-12-01T00:00:00.000Z": 42
     }
   },
   "Engine": {
@@ -1159,7 +1160,12 @@
     "We Were Here Together",
     "Catlateral Damage: Remeowstered",
     "Hero's Hour",
-    "The Elder Scrolls II: Daggerfall"
+    "The Elder Scrolls II: Daggerfall",
+    "Two Point Hospital",
+    "Crying Suns",
+    "Graveyard Keeper",
+    "LISA: Definitive Edition",
+    "PlateUp!"
   ],
   "Genre": {
     "2.5D Platformer": 1,
@@ -1177,7 +1183,7 @@
     "Action Roguelike": 13,
     "Action Roguelite": 5,
     "Action Simulation": 1,
-    "Adventure": 64,
+    "Adventure": 65,
     "Adventure Platformer": 1,
     "Adventure RPG": 1,
     "Arcade": 2,
@@ -1218,6 +1224,7 @@
     "First Person Shooter": 1,
     "Flightsim": 1,
     "God Game": 1,
+    "Graveyard Simulation": 1,
     "Hacking": 2,
     "Hero Shooter": 1,
     "Hidden Object Puzzle": 1,
@@ -1231,6 +1238,7 @@
     "Life Simulator": 1,
     "MMORPG": 1,
     "Management": 1,
+    "Management Sim": 1,
     "Management Simulator": 1,
     "Metroidvania": 16,
     "Mining": 1,
@@ -1262,8 +1270,10 @@
     "Roguelike Strategy": 1,
     "Roguelite": 5,
     "Roguelite Deckbuilder": 2,
+    "Roguelite Management Sim": 1,
     "Roguelite RPG": 1,
     "Roguelite Space Sim": 1,
+    "Roguelite Tactics": 1,
     "Role-Playing Game": 2,
     "Role-playing": 1,
     "Sandbox": 2,
@@ -1584,19 +1594,20 @@
       "2026-11-29T00:00:00.000Z": 1,
       "2026-11-30T00:00:00.000Z": 15,
       "2026-12-12T00:00:00.000Z": 2,
-      "2026-12-15T00:00:00.000Z": 39
+      "2026-12-15T00:00:00.000Z": 39,
+      "2026-12-20T00:00:00.000Z": 5
     },
     "Rating": {
       "completable": 25,
       "doesn't launch": 8,
       "intermediate bugs": 7,
-      "launches": 613,
+      "launches": 618,
       "major bugs": 21,
       "minor bugs": 2
     },
     "RatingNum": {
       "0": 8,
-      "1": 613,
+      "1": 618,
       "2": 21,
       "3": 7,
       "4": 2,
@@ -1616,7 +1627,7 @@
     "https://minecraft.net/": 1,
     "https://mmr.quarkrobot.com/": 1,
     "https://playism.com/": 2,
-    "https://store.epicgames.com/": 57,
+    "https://store.epicgames.com/": 61,
     "https://store.steampowered.com/": 566,
     "https://vgperson.com/": 1,
     "https://www.aedemphia-rpg.net/": 1,
@@ -1624,7 +1635,7 @@
     "https://www.atthegatesgame.com/": 1,
     "https://www.ebay.com/": 1,
     "https://www.epicgames.com/": 1,
-    "https://www.gog.com/": 257,
+    "https://www.gog.com/": 258,
     "https://www.humblebundle.com/": 76,
     "https://www.puppygames.net/": 1,
     "https://www.runescape.com/": 1,
@@ -1651,7 +1662,7 @@
     "Lovecraftian": 7,
     "NSFW": 1,
     "ROM": 4,
-    "RPG": 11,
+    "RPG": 13,
     "Sokoban-style": 1,
     "Tetris-like": 1,
     "WW2": 1,
@@ -1660,7 +1671,7 @@
     "action": 43,
     "action RPG": 1,
     "action roguelike": 2,
-    "adventure": 35,
+    "adventure": 36,
     "alaska": 1,
     "aliens": 1,
     "animals": 4,
@@ -1694,7 +1705,7 @@
     "cards": 1,
     "cartoon": 4,
     "cartoony": 3,
-    "casual": 39,
+    "casual": 40,
     "cat": 1,
     "cats": 8,
     "cellshade": 1,
@@ -1714,6 +1725,7 @@
     "comedy": 11,
     "competitive": 1,
     "conspiracy": 2,
+    "cooking": 1,
     "cozy": 2,
     "crafting": 4,
     "crazy": 1,
@@ -1767,14 +1779,14 @@
     "free-to-play": 2,
     "freetoplay": 2,
     "freeware": 2,
-    "funny": 6,
+    "funny": 7,
     "furry": 2,
     "futuristic": 1,
     "gambling": 2,
     "gangs": 1,
     "genre-defining": 2,
     "ghosts": 1,
-    "gore": 13,
+    "gore": 14,
     "gothic": 3,
     "graphical violence": 1,
     "guns": 1,
@@ -1793,11 +1805,11 @@
     "hongkong": 1,
     "horror": 27,
     "humor": 15,
-    "humour": 4,
+    "humour": 5,
     "idler": 3,
     "immersive sim": 1,
     "incremental": 1,
-    "indie": 396,
+    "indie": 400,
     "indie classic": 1,
     "inuit": 1,
     "inventory management": 1,
@@ -1918,21 +1930,21 @@
     "short": 3,
     "side scroller": 1,
     "sidescroller": 1,
-    "simulation": 10,
+    "simulation": 11,
     "singleplayer": 3,
     "slot machine": 1,
     "sokoban-like": 1,
     "sokoban-style": 2,
     "souls-like": 5,
     "soviet": 1,
-    "space": 25,
+    "space": 26,
     "splitscreen": 1,
     "spooky": 2,
     "sports": 1,
     "stealth": 9,
     "steampunk": 1,
     "story-rich": 42,
-    "strategy": 21,
+    "strategy": 22,
     "stylish": 1,
     "superhero": 3,
     "surreal": 4,
@@ -2165,7 +2177,8 @@
       "2026-11-29T00:00:00.000Z": 1,
       "2026-11-30T00:00:00.000Z": 1,
       "2026-12-12T00:00:00.000Z": 2,
-      "2026-12-15T00:00:00.000Z": 40
+      "2026-12-15T00:00:00.000Z": 40,
+      "2026-12-20T00:00:00.000Z": 5
     },
     "Year": {
       "1970-01-01T00:00:00.000Z": 109,
@@ -2173,7 +2186,7 @@
       "2023-01-01T00:00:00.000Z": 286,
       "2024-01-01T00:00:00.000Z": 103,
       "2025-01-01T00:00:00.000Z": 35,
-      "2026-01-01T00:00:00.000Z": 259
+      "2026-01-01T00:00:00.000Z": 264
     },
     "YearMonth": {
       "1970-01-01T00:00:00.000Z": 109,
@@ -2215,7 +2228,7 @@
       "2026-09-01T00:00:00.000Z": 18,
       "2026-10-01T00:00:00.000Z": 81,
       "2026-11-01T00:00:00.000Z": 48,
-      "2026-12-01T00:00:00.000Z": 42
+      "2026-12-01T00:00:00.000Z": 47
     }
   },
   "Year": {
@@ -2247,12 +2260,12 @@
     "2015": 35,
     "2016": 49,
     "2017": 42,
-    "2018": 47,
-    "2019": 45,
+    "2018": 49,
+    "2019": 46,
     "2020": 49,
     "2021": 65,
-    "2022": 62,
-    "2023": 51,
+    "2022": 63,
+    "2023": 52,
     "2024": 64,
     "2025": 39,
     "2026": 35

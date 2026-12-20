@@ -4508,6 +4508,39 @@
     "Year": "2021-01-01T00:00:00.000Z"
   },
   {
+    "Added": "2026-12-20T00:00:00.000Z",
+    "Dev": "Alt Shift",
+    "Engine": "",
+    "Game": "Crying Suns",
+    "Genre": [
+      "Roguelite Tactics"
+    ],
+    "Hints": "",
+    "Id": "812",
+    "IgdbId": "95032",
+    "Pub": "Alternative Shift SAS",
+    "Runtime": "",
+    "Setup": "",
+    "Status": {
+      "StatusComment": "",
+      "StatusDate": "2026-12-20T00:00:00.000Z",
+      "StatusNumber": "1",
+      "StatusText": "launches"
+    },
+    "Store": [
+      "https://store.epicgames.com/p/crying-suns"
+    ],
+    "Tags": [
+      "RPG",
+      "indie",
+      "space",
+      "strategy"
+    ],
+    "Updated": "2026-12-20T00:00:00.000Z",
+    "Version": "",
+    "Year": "2019-01-01T00:00:00.000Z"
+  },
+  {
     "Added": "2026-10-16T00:00:00.000Z",
     "Dev": "Brace Yourself Games",
     "Engine": "",
@@ -9009,6 +9042,37 @@
     "Year": ""
   },
   {
+    "Added": "2026-12-20T00:00:00.000Z",
+    "Dev": "Lazy Bear Games",
+    "Engine": "",
+    "Game": "Graveyard Keeper",
+    "Genre": [
+      "Graveyard Simulation"
+    ],
+    "Hints": "",
+    "Id": "813",
+    "IgdbId": "27384",
+    "Pub": "tinyBuild",
+    "Runtime": "",
+    "Setup": "",
+    "Status": {
+      "StatusComment": "",
+      "StatusDate": "2026-12-20T00:00:00.000Z",
+      "StatusNumber": "1",
+      "StatusText": "launches"
+    },
+    "Store": [
+      "https://store.epicgames.com/p/graveyard-keeper-fa5116"
+    ],
+    "Tags": [
+      "adventure",
+      "indie"
+    ],
+    "Updated": "2026-12-20T00:00:00.000Z",
+    "Version": "",
+    "Year": "2018-01-01T00:00:00.000Z"
+  },
+  {
     "Added": "1970-01-01T00:00:00.000Z",
     "Dev": "John Watson",
     "Engine": "Godot",
@@ -11775,6 +11839,38 @@
     "Updated": "2026-12-15T00:00:00.000Z",
     "Version": "",
     "Year": "2022-01-01T00:00:00.000Z"
+  },
+  {
+    "Added": "2026-12-20T00:00:00.000Z",
+    "Dev": "Dingaling Productions",
+    "Engine": "",
+    "Game": "LISA: Definitive Edition",
+    "Genre": [
+      "Adventure"
+    ],
+    "Hints": "",
+    "Id": "814",
+    "IgdbId": "252184",
+    "Pub": "Serenity Forge",
+    "Runtime": "",
+    "Setup": "",
+    "Status": {
+      "StatusComment": "",
+      "StatusDate": "2026-12-20T00:00:00.000Z",
+      "StatusNumber": "1",
+      "StatusText": "launches"
+    },
+    "Store": [
+      "https://store.epicgames.com/p/lisa-the-painful-0c7e2a"
+    ],
+    "Tags": [
+      "RPG",
+      "gore",
+      "indie"
+    ],
+    "Updated": "2026-12-20T00:00:00.000Z",
+    "Version": "",
+    "Year": "2023-01-01T00:00:00.000Z"
   },
   {
     "Added": "2023-10-09T00:00:00.000Z",
@@ -15768,6 +15864,37 @@
     "Updated": "2026-12-15T00:00:00.000Z",
     "Version": "",
     "Year": "2025-01-01T00:00:00.000Z"
+  },
+  {
+    "Added": "2026-12-20T00:00:00.000Z",
+    "Dev": "It's happening",
+    "Engine": "",
+    "Game": "PlateUp!",
+    "Genre": [
+      "Roguelite Management Sim"
+    ],
+    "Hints": "",
+    "Id": "815",
+    "IgdbId": "151353",
+    "Pub": "Yogscast Games Limited",
+    "Runtime": "",
+    "Setup": "",
+    "Status": {
+      "StatusComment": "",
+      "StatusDate": "2026-12-20T00:00:00.000Z",
+      "StatusNumber": "1",
+      "StatusText": "launches"
+    },
+    "Store": [
+      "https://store.epicgames.com/p/plateup-a99631"
+    ],
+    "Tags": [
+      "cooking",
+      "indie"
+    ],
+    "Updated": "2026-12-20T00:00:00.000Z",
+    "Version": "",
+    "Year": "2022-01-01T00:00:00.000Z"
   },
   {
     "Added": "2023-10-09T00:00:00.000Z",
@@ -23246,6 +23373,39 @@
     "Updated": "2024-08-06T00:00:00.000Z",
     "Version": "",
     "Year": "2023-01-01T00:00:00.000Z"
+  },
+  {
+    "Added": "2026-12-20T00:00:00.000Z",
+    "Dev": "Two Point Studios",
+    "Engine": "",
+    "Game": "Two Point Hospital",
+    "Genre": [
+      "Management Sim"
+    ],
+    "Hints": "",
+    "Id": "811",
+    "IgdbId": "82117",
+    "Pub": "SEGA",
+    "Runtime": "",
+    "Setup": "",
+    "Status": {
+      "StatusComment": "",
+      "StatusDate": "2026-12-20T00:00:00.000Z",
+      "StatusNumber": "1",
+      "StatusText": "launches"
+    },
+    "Store": [
+      "https://www.gog.com/en/game/two_point_hospital"
+    ],
+    "Tags": [
+      "casual",
+      "funny",
+      "humour",
+      "simulation"
+    ],
+    "Updated": "2026-12-20T00:00:00.000Z",
+    "Version": "",
+    "Year": "2018-01-01T00:00:00.000Z"
   },
   {
     "Added": "1970-01-01T00:00:00.000Z",
