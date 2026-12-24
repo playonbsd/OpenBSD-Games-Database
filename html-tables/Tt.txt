@@ -816,6 +816,25 @@
   <td>350434</td>
 </tr>
 <tr>
+  <td>817</td>
+  <td>The Incredible Adventures of Van Helsing: Final Cut</td>
+  <td></td>
+  <td>StatusDate: 2026-12-24T00:00:00.000Z, StatusNumber: 1, StatusText: launches</td>
+  <td>https://www.gog.com/en/game/the_incredible_adventures_of_van_helsing_final_cut</td>
+  <td>appears to only launch VanHelsing_x64_win10.exe successfully (which is D3D9)</td>
+  <td>Action RPG</td>
+  <td>RPG, fantasy, indie</td>
+  <td>NeocoreGames</td>
+  <td>NeocoreGames</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td>2015-01-01T00:00:00.000Z</td>
+  <td>2026-12-24T00:00:00.000Z</td>
+  <td>2026-12-24T00:00:00.000Z</td>
+  <td>26129</td>
+</tr>
+<tr>
   <td>198</td>
   <td>The Isolated Town</td>
   <td>1.0.0</td>

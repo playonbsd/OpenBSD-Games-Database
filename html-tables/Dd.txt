@@ -1120,6 +1120,25 @@
   <td>87</td>
 </tr>
 <tr>
+  <td>819</td>
+  <td>Dungeon Clawler</td>
+  <td></td>
+  <td>StatusDate: 2026-12-24T00:00:00.000Z, StatusNumber: 1, StatusText: launches</td>
+  <td>https://store.epicgames.com/p/dungeon-clawler-e9f16f</td>
+  <td></td>
+  <td>Roguelite Card Game</td>
+  <td>colourful, indie</td>
+  <td>Stray Fawn Studio</td>
+  <td>Stray Fawn Publishing</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td>2024-01-01T00:00:00.000Z</td>
+  <td>2026-12-24T00:00:00.000Z</td>
+  <td>2026-12-24T00:00:00.000Z</td>
+  <td>290897</td>
+</tr>
+<tr>
   <td>481</td>
   <td>Dungeons & Keyboards</td>
   <td>1.1.1</td>

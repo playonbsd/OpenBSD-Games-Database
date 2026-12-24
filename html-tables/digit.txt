@@ -18,6 +18,25 @@
   <td>265505</td>
 </tr>
 <tr>
+  <td>818</td>
+  <td>1000xRESIST</td>
+  <td></td>
+  <td>StatusComment: - fullscreen not working properly in cwm, StatusDate: 2026-12-24T00:00:00.000Z, StatusNumber: 3, StatusText: intermediate bugs</td>
+  <td>https://store.epicgames.com/p/1000xresist-fd0537</td>
+  <td></td>
+  <td>Adventure</td>
+  <td>indie, scifi</td>
+  <td>sunset visitor</td>
+  <td>Fellow Traveller</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td>2024-01-01T00:00:00.000Z</td>
+  <td>2026-12-24T00:00:00.000Z</td>
+  <td>2026-12-24T00:00:00.000Z</td>
+  <td>218282</td>
+</tr>
+<tr>
   <td>613</td>
   <td>20 More, Somehow Even Smaller, Mazes</td>
   <td></td>

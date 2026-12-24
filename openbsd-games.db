@@ -14669,3 +14669,75 @@ Status	1 (2026-12-20)
 Added	2026-12-20
 Updated	2026-12-20
 IgdbId	110248
+
+Game	The Incredible Adventures of Van Helsing: Final Cut
+Id	817
+Engine
+Setup
+Runtime
+Store	https://www.gog.com/en/game/the_incredible_adventures_of_van_helsing_final_cut
+Hints	appears to only launch VanHelsing_x64_win10.exe successfully (which is D3D9)
+Genre	Action RPG
+Tags	fantasy, RPG, indie
+Year	2015
+Dev	NeocoreGames
+Pub	NeocoreGames
+Version
+Status	1 (2026-12-24)
+Added	2026-12-24
+Updated	2026-12-24
+IgdbId	26129
+
+Game	1000xRESIST
+Id	818
+Engine
+Setup
+Runtime
+Store	https://store.epicgames.com/p/1000xresist-fd0537
+Hints
+Genre	Adventure
+Tags	indie, scifi
+Year	2024
+Dev	sunset visitor
+Pub	Fellow Traveller
+Version
+Status	3 (2026-12-24) - fullscreen not working properly in cwm
+Added	2026-12-24
+Updated	2026-12-24
+IgdbId	218282
+
+Game	Dungeon Clawler
+Id	819
+Engine
+Setup
+Runtime
+Store	https://store.epicgames.com/p/dungeon-clawler-e9f16f
+Hints
+Genre	Roguelite Card Game
+Tags	indie, colourful
+Year	2024
+Dev	Stray Fawn Studio
+Pub	Stray Fawn Publishing
+Version
+Status	1 (2026-12-24)
+Added	2026-12-24
+Updated	2026-12-24
+IgdbId	290897
+
+Game	Fortune Seller
+Id	820
+Engine
+Setup
+Runtime
+Store	https://store.epicgames.com/p/fortune-seller-218103
+Hints
+Genre	Puzzle
+Tags	indie, strategy
+Year	2026
+Dev	Kiwick
+Pub	Kiwick
+Version
+Status	1 (2026-12-24)
+Added	2026-12-24
+Updated	2026-12-24
+IgdbId	361069

@@ -32,6 +32,37 @@
     "Year": "2023-01-01T00:00:00.000Z"
   },
   {
+    "Added": "2026-12-24T00:00:00.000Z",
+    "Dev": "sunset visitor",
+    "Engine": "",
+    "Game": "1000xRESIST",
+    "Genre": [
+      "Adventure"
+    ],
+    "Hints": "",
+    "Id": "818",
+    "IgdbId": "218282",
+    "Pub": "Fellow Traveller",
+    "Runtime": "",
+    "Setup": "",
+    "Status": {
+      "StatusComment": "- fullscreen not working properly in cwm",
+      "StatusDate": "2026-12-24T00:00:00.000Z",
+      "StatusNumber": "3",
+      "StatusText": "intermediate bugs"
+    },
+    "Store": [
+      "https://store.epicgames.com/p/1000xresist-fd0537"
+    ],
+    "Tags": [
+      "indie",
+      "scifi"
+    ],
+    "Updated": "2026-12-24T00:00:00.000Z",
+    "Version": "",
+    "Year": "2024-01-01T00:00:00.000Z"
+  },
+  {
     "Added": "2026-09-18T00:00:00.000Z",
     "Dev": "FLEB",
     "Engine": "Godot",
@@ -6806,6 +6837,37 @@
     "Year": "1998-01-01T00:00:00.000Z"
   },
   {
+    "Added": "2026-12-24T00:00:00.000Z",
+    "Dev": "Stray Fawn Studio",
+    "Engine": "",
+    "Game": "Dungeon Clawler",
+    "Genre": [
+      "Roguelite Card Game"
+    ],
+    "Hints": "",
+    "Id": "819",
+    "IgdbId": "290897",
+    "Pub": "Stray Fawn Publishing",
+    "Runtime": "",
+    "Setup": "",
+    "Status": {
+      "StatusComment": "",
+      "StatusDate": "2026-12-24T00:00:00.000Z",
+      "StatusNumber": "1",
+      "StatusText": "launches"
+    },
+    "Store": [
+      "https://store.epicgames.com/p/dungeon-clawler-e9f16f"
+    ],
+    "Tags": [
+      "colourful",
+      "indie"
+    ],
+    "Updated": "2026-12-24T00:00:00.000Z",
+    "Version": "",
+    "Year": "2024-01-01T00:00:00.000Z"
+  },
+  {
     "Added": "2024-09-22T00:00:00.000Z",
     "Dev": "Corgibox",
     "Engine": "Godot",
@@ -8253,6 +8315,37 @@
     "Updated": "2024-07-06T00:00:00.000Z",
     "Version": "",
     "Year": "2018-01-01T00:00:00.000Z"
+  },
+  {
+    "Added": "2026-12-24T00:00:00.000Z",
+    "Dev": "Kiwick",
+    "Engine": "",
+    "Game": "Fortune Seller",
+    "Genre": [
+      "Puzzle"
+    ],
+    "Hints": "",
+    "Id": "820",
+    "IgdbId": "361069",
+    "Pub": "Kiwick",
+    "Runtime": "",
+    "Setup": "",
+    "Status": {
+      "StatusComment": "",
+      "StatusDate": "2026-12-24T00:00:00.000Z",
+      "StatusNumber": "1",
+      "StatusText": "launches"
+    },
+    "Store": [
+      "https://store.epicgames.com/p/fortune-seller-218103"
+    ],
+    "Tags": [
+      "indie",
+      "strategy"
+    ],
+    "Updated": "2026-12-24T00:00:00.000Z",
+    "Version": "",
+    "Year": "2026-01-01T00:00:00.000Z"
   },
   {
     "Added": "2024-08-24T00:00:00.000Z",
@@ -22192,6 +22285,38 @@
     "Updated": "2026-07-31T00:00:00.000Z",
     "Version": "",
     "Year": "2026-01-01T00:00:00.000Z"
+  },
+  {
+    "Added": "2026-12-24T00:00:00.000Z",
+    "Dev": "NeocoreGames",
+    "Engine": "",
+    "Game": "The Incredible Adventures of Van Helsing: Final Cut",
+    "Genre": [
+      "Action RPG"
+    ],
+    "Hints": "appears to only launch VanHelsing_x64_win10.exe successfully (which is D3D9)",
+    "Id": "817",
+    "IgdbId": "26129",
+    "Pub": "NeocoreGames",
+    "Runtime": "",
+    "Setup": "",
+    "Status": {
+      "StatusComment": "",
+      "StatusDate": "2026-12-24T00:00:00.000Z",
+      "StatusNumber": "1",
+      "StatusText": "launches"
+    },
+    "Store": [
+      "https://www.gog.com/en/game/the_incredible_adventures_of_van_helsing_final_cut"
+    ],
+    "Tags": [
+      "RPG",
+      "fantasy",
+      "indie"
+    ],
+    "Updated": "2026-12-24T00:00:00.000Z",
+    "Version": "",
+    "Year": "2015-01-01T00:00:00.000Z"
   },
   {
     "Added": "2023-07-14T00:00:00.000Z",

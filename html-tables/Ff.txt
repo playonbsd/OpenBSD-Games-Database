@@ -360,6 +360,25 @@
   <td>138716</td>
 </tr>
 <tr>
+  <td>820</td>
+  <td>Fortune Seller</td>
+  <td></td>
+  <td>StatusDate: 2026-12-24T00:00:00.000Z, StatusNumber: 1, StatusText: launches</td>
+  <td>https://store.epicgames.com/p/fortune-seller-218103</td>
+  <td></td>
+  <td>Puzzle</td>
+  <td>indie, strategy</td>
+  <td>Kiwick</td>
+  <td>Kiwick</td>
+  <td></td>
+  <td></td>
+  <td></td>
+  <td>2026-01-01T00:00:00.000Z</td>
+  <td>2026-12-24T00:00:00.000Z</td>
+  <td>2026-12-24T00:00:00.000Z</td>
+  <td>361069</td>
+</tr>
+<tr>
   <td>471</td>
   <td>FoxTail</td>
   <td>1.2.902</td>
