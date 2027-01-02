@@ -79,6 +79,7 @@ sub db2dsc( $in ) {
 	while ( <$fh> ) {
 
 		if (  /^\s*$/ ) {
+			next unless %{ $out->[ $counter ] };
 			# new Game entry starts with empty line
 			$counter++;
 			push( @{ $out }, {} );
@@ -87,6 +88,7 @@ sub db2dsc( $in ) {
 			next;		# skip if line starts with '#'
 		}
 		elsif ( /^([^\t\n]*)\t?(.*)/ ) {
+			die "unrecognized entry: $_" unless exists $hints{$1};
 			if ( $hints{$1} == SKIP ) {
 				next;
 			}
@@ -174,6 +176,7 @@ sub db2dsc( $in ) {
 		}
 	}
 	close $fh;
+	pop @$out unless %{ $out->[-1] };
 
 	# sort main array levels
 	@$out = sort { $a->{ Game } cmp $b->{ Game } } @$out;
